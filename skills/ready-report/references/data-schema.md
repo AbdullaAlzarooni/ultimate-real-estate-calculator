@@ -70,3 +70,6 @@ the section opens on the tab it belongs to. Photos go in `data/<name>-img/dev/` 
 
 ## Modules (optional, `modules.md`)
 `UNITS.studio.distressed=true` → Distressed deal test · `UNITS.studio.mortgageReport=true` → mortgage deal test + opens on a mortgage (set `defBuyer:1`).
+`tenancy:{rent, until:"YYYY-MM-DD", src}` (with `distressed:true`) → "With the current tenant" card: next-12-months Rental ROI with the sitting tenant (`modules.md` → Current tenancy).
+`furn:{prem:0, Upsf:null, Usm:null, …}` → no furnished data for this building: the furnished option adds nothing and the unfurnished rows show "–".
+Listings: put this unit first with site `"me"` and id `"self"`, and set `listings.self:"self"`; its row uses the report's own numbers and is tagged "This unit".

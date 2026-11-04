@@ -5,7 +5,7 @@ A report shows a module only when its data is in the data file; with none of it,
 
 | Module | Off-plan Report | Post-Handover Report | Ready Property Report |
 |---|---|---|---|
-| **Distressed deal test** (section 1 A: 7% rental ROI + 10% below what similar units sold for; both must be met) | `distressed:true` + `proj` (this project's own DLD sales) | `distressed:true` + `proj` | `distressed:true` (compares with the size-matched sales already in the data) |
+| **Distressed deal test** (section 1 A: 7% rental ROI + 10% below what similar units sold for; both must be met, or 15%+ below on price alone; see *Distressed verdict*) | `distressed:true` + `proj` (this project's own DLD sales) | `distressed:true` + `proj` | `distressed:true` (compares with the size-matched sales already in the data) |
 | **Market evidence + Similar listings now** | whenever the data has `proj` (`proj.listings` for the listings) | same as off-plan | always (the Ready data already has them) |
 | **Mortgage** (cash / mortgage switch, "Your mortgage, year by year") | when the data has `construction`, `eibor`, `mortgage`, `buyers`, `varDefaults`; a developer × bank deal adds `offer` (`bank-offers.md`) | **never** (a mortgage makes no sense on a post-handover plan) | always available; `mortgageReport:true` adds the mortgage deal test (positive cashflow) and opens the year-by-year section |
 | **Developer** (optional, slow, ask first) | `dev` | `dev` | `dev` |
@@ -16,6 +16,22 @@ A distressed deal is a **resale by an owner** (secondary market), off-plan or re
 primary unless the data says `market:"secondary"`; Ready counts as secondary unless it says `market:"primary"`.
 In the listings, units still sold new by the developer (Property Finder "off_plan_primary", Bayut "Initial Sale") get
 **New** instead of a distressed verdict (11th item field `1`) and are left out of the distressed-deal count.
+
+## Distressed verdict (all three calculators, Nov 2026)
+The two objectives stay as on the form: **Rental ROI** (net rent ÷ your cash; Yes at 7%+, Almost at 6–7%) and **capital
+appreciation** (comparable AED/sqft vs this unit's; Yes at 10%+ below, Almost at 7–10%). The "Distressed deal?" card and the
+listings table's tag then say:
+
+| Situation | Verdict |
+|---|---|
+| both objectives met | **Yes · both objectives met** |
+| only the price passes and it is **15%+** below the comparables | **Yes · on price alone** (listings tag "Yes · price") |
+| only the price passes, **12–15%** below | **Almost** (just under the price-alone level) |
+| only the rent passes, **9%+** Rental ROI without the 10% discount | **High-yield deal, not distressed** (tag "High yield") |
+| otherwise | Almost (neither objective a No) / No |
+
+Why 15%: buying costs are about 7% of the price, so 15% below still leaves about 8% of value on day one; a high rent with the
+price at market is a good rent deal, not a below-market (distressed) sale. The main test always uses **market rent**.
 
 ## Section order (all three calculators)
 1 Is it a good deal? · 2 What could happen · 3 Market evidence · 4 Similar listings now · 5 Your mortgage, year by year ·

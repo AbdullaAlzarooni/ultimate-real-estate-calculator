@@ -80,20 +80,44 @@ Follow `developer-section.md`. Photos in `data/<name>-img/dev/`.
 - Re-read all text for contradictions.
 
 ## 10. Client PDF
-Headless Chrome (print CSS hides the controls and what-ifs and shows the recommended view):
+Before every build or republish of a report with a mortgage, re-read that day's EIBOR on the Central Bank page (CBUAE) and update `eibor`.
+
+Make **two PDFs** with headless Chrome (fresh `--user-data-dir` each time and a cache-busting `&v=` so Chrome never prints an old copy):
 ```bash
-"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --disable-gpu \
-  --no-pdf-header-footer --user-data-dir=/tmp/chrome-pdf --virtual-time-budget=15000 --print-to-pdf="$PWD/<Name>-client.pdf" \
-  "http://localhost:8000/<name>.html"    # the process may hang after writing: kill it once the file exists
+C="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+# 1) the client PDF: recommended view, every section (incl. Location & comfort), mortgage chart per year
+"$C" --headless=new --disable-gpu --no-pdf-header-footer --user-data-dir="$(mktemp -d)" --virtual-time-budget=20000 \
+  --print-to-pdf="$PWD/<Name>-client.pdf" "http://localhost:8000/<name>.html?pdf=1&v=$(date +%s)"
+# 2) the Location pages only (view map, area map, drive times, news, footer)
+"$C" --headless=new --disable-gpu --no-pdf-header-footer --user-data-dir="$(mktemp -d)" --virtual-time-budget=20000 \
+  --print-to-pdf="$PWD/<Name>-client-location.pdf" "http://localhost:8000/<name>.html?part=loc&v=$(date +%s)"
+# the process may hang after writing: kill it once the file exists
 ```
-Set `pdf:"<Name>-client.pdf"` in the data file so the "Download PDF" button links to it. Open the PDF and check
-every page (photos, developer cards).
+Set `pdf:"<Name>-client.pdf"` in the data file. The location file must be called the same name + `-location.pdf`.
+
+What the client PDF contains: every section the page shows, plus a print-only page with **all cases / all market scenarios
+and their maths** (off-plan and post-handover: "ALL THREE CASES"; ready: "ALL MARKET SCENARIOS"), the Location & comfort
+section (the area map starts on its own page; its buttons and filters are hidden) and the footer. Left out: the menu,
+the controls, section "The calculations" and the month-by-month mortgage schedule (the year-by-year table stays).
+
+**Download PDF button.** In the page, the button builds the PDF from the reader's **current settings** (cash or mortgage,
+buyer, rent, years…): html2canvas + jsPDF capture the sections that depend on the settings (always in light colours,
+also when the page is dark), and pdf-lib appends the pages of `<Name>-client-location.pdf`. About 10 seconds. If the
+location file is missing it captures everything itself (slower); if anything fails it downloads `<Name>-client.pdf`.
+"★ Recommended view" resets the picks first.
+
+Check with PyMuPDF: page count, the all-cases/all-scenarios page exists and matches the page, "Location & comfort" is
+there, "Month-by-month" is not, and every image shows.
 
 ## 11. Share
 - Claude.ai Artifacts (if available): publish `<name>.html` with `files` = every path in `<name>.files.txt`,
   **published at exactly that path, including `data/`**, + the PDF, and `capabilities: {downloads: true}`.
   Update the same artifact URL on later changes. Artifacts start private — remind the user to Share.
 - Otherwise: zip `<name>.html` + `data/<name>-img/` + PDF, or host the folder (any static host).
+- Publish **both PDFs** (`<Name>-client.pdf` and `<Name>-client-location.pdf`) with the report.
+- **Artifact limit: 511 files per artifact, 255 files / 64 MB per publish.** A report with the area map has about 500 files:
+  publish in batches to the same URL (files left out are kept). If it is over 511, embed the map's `img/places/*.webp`
+  in the HTML as data URIs (71 files, about 1.6 MB).
 
 ## 12. Hand-over message
 Short: link, the verdict line, net rent + yield (cash, and with the default mortgage), sale after N years, what

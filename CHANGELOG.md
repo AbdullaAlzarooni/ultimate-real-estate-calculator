@@ -2,6 +2,20 @@
 
 The collection has its own version; each calculator also has its own version and changelog.
 
+## v1.6 — 4 Nov 2026
+| Calculator | Version |
+|---|---|
+| Off-plan Report | 1.6.0 ([changelog](skills/offplan-report/CHANGELOG.md)) |
+| Post-Handover Report | 1.4.0 ([changelog](skills/posthandover-report/CHANGELOG.md)) |
+| Ready Property Report | 1.3.0 ([changelog](skills/ready-report/CHANGELOG.md)) |
+| Airbnb / holiday home | coming soon |
+
+- **New distressed rule** in all three: both objectives = distressed; on one objective only, 15%+ below on price = distressed (12–15% almost) and 9%+ rental ROI without the discount = "High-yield deal, not distressed".
+- **Download PDF follows your settings** on the page (cash or mortgage, buyer, rent, years), always in light colours, about 10 seconds.
+- **Fuller client PDF**: all cases / all market scenarios page with the maths, Location & comfort section (view map, area map, drive times, news); the month-by-month schedule is left out.
+- **Ready**: current-tenancy card (Rental ROI for the next 12 months with the sitting tenant); mortgage chart per year in the PDF.
+- Light / dark switch moved to the top right of the report; view-map and area-map framing fixed.
+
 ## v1.5 — 19 Oct 2026
 | Calculator | Version |
 |---|---|
