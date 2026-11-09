@@ -2,7 +2,7 @@
 
 [![Latest: v1.6](https://img.shields.io/badge/latest-v1.6-2ea44f)](https://github.com/AbdullaAlzarooni/ultimate-real-estate-calculator/releases/latest)
 
-**Version 1.4** · [Changelog](CHANGELOG.md) · [Releases](https://github.com/AbdullaAlzarooni/ultimate-real-estate-calculator/releases)
+**Version 1.6** · [Changelog](CHANGELOG.md) · [Releases](https://github.com/AbdullaAlzarooni/ultimate-real-estate-calculator/releases)
 
 by **Abdulla Alzarooni** · Real Estate with Abdulla Alzarooni ·
 [Instagram](https://www.instagram.com/abdulla.al.zarooni)
