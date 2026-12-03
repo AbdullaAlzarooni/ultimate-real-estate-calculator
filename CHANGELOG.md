@@ -2,6 +2,17 @@
 
 The collection has its own version; each calculator also has its own version and changelog.
 
+## v1.7 — 3 Dec 2026
+| Calculator | Version |
+|---|---|
+| Off-plan Report | 1.6.0 ([changelog](skills/offplan-report/CHANGELOG.md)) |
+| Post-Handover Report | 1.4.0 ([changelog](skills/posthandover-report/CHANGELOG.md)) |
+| Ready Property Report | 1.3.0 ([changelog](skills/ready-report/CHANGELOG.md)) |
+| **Villa Comparison Report** | **1.0.0 (new)** ([changelog](skills/villa-comparison-report/CHANGELOG.md)) |
+| Airbnb / holiday home | coming soon |
+
+- **New calculator: Villa Comparison Report.** 2–4 villas or townhouses side by side: net built-up area, price plus registration fee and commission, price per sqft of BUA and plot, cash until handover and years to completion, with the best value in each row marked, winner cards, bars, an analysis, a bottom line and a dark A4 PDF.
+
 ## v1.6 — 4 Nov 2026
 | Calculator | Version |
 |---|---|

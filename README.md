@@ -1,8 +1,8 @@
 # The Ultimate Real Estate Calculator
 
-[![Latest: v1.6](https://img.shields.io/badge/latest-v1.6-2ea44f)](https://github.com/AbdullaAlzarooni/ultimate-real-estate-calculator/releases/latest)
+[![Latest: v1.7](https://img.shields.io/badge/latest-v1.7-2ea44f)](https://github.com/AbdullaAlzarooni/ultimate-real-estate-calculator/releases/latest)
 
-**Version 1.6** · [Changelog](CHANGELOG.md) · [Releases](https://github.com/AbdullaAlzarooni/ultimate-real-estate-calculator/releases)
+**Version 1.7** · [Changelog](CHANGELOG.md) · [Releases](https://github.com/AbdullaAlzarooni/ultimate-real-estate-calculator/releases)
 
 by **Abdulla Alzarooni** · Real Estate with Abdulla Alzarooni ·
 [Instagram](https://www.instagram.com/abdulla.al.zarooni)
@@ -21,7 +21,11 @@ all the maths is shown step by step.
 
 <img src="docs/images/view-map-gis.jpg" alt="View map: what each side of the building faces">
 
-**New in v1.6:** a new distressed rule (15% below on price alone, or a "high-yield deal" when only the rent is strong), a Download PDF that follows your on-screen settings, and a fuller client PDF with the location pages.
+**New in v1.7: Villa Comparison Report.** Compare 2–4 villas or townhouses side by side (net built-up area, price + fees, price per sqft of BUA and plot, cash until handover, years to completion) and get a client-ready report and PDF.
+
+<img src="docs/images/villa-comparison.jpg" width="560" alt="Villa comparison report: verdict and comparison table">
+
+**In v1.6:** a new distressed rule (15% below on price alone, or a "high-yield deal" when only the rent is strong), a Download PDF that follows your on-screen settings, and a fuller client PDF with the location pages.
 
 **Since v1.5: an interactive area map** in every report: roads, metro and rail (built and planned), 215 community areas with cards and news, places, schools and hospitals, search, and drive times to the nearest places, in English and Arabic.
 
@@ -35,6 +39,7 @@ More screenshots on the [Off-plan Report](skills/offplan-report/README.md#see-it
 | [**Off-plan Report**](skills/offplan-report/README.md) | Sales offer / brochure / Reelly or GenieMap link → full off-plan evaluation (profit at handover, yield, what-ifs, supply & demand, optional developer section, payment plan, view map, location, PDF) · **distressed deal test** for resales · **similar listings** with possible distressed deals · **mortgage** with developer × bank deals (e.g. ADCB × Ellington) | 1.6.0 |
 | [**Post-Handover Report**](skills/posthandover-report/README.md) | Units on a post-handover payment plan (60/40, 50/50…) → everything in the off-plan report plus: does the rent cover the instalments after handover, monthly top-up, yield on your cash, empty-months slider · **distressed deal test** for resales · **similar listings** with possible distressed deals (no mortgage: it doesn't apply to post-handover plans) | 1.4.0 |
 | [**Ready Property Report**](skills/ready-report/README.md) | Bayut / Property Finder listing of a ready unit → price vs size-matched recent sales in the building, rent (unfurnished / furnished) and yield on your cash, **cash or mortgage** (UAE National / Resident / Non-resident, 1st or 2nd mortgage, fixed rate then EIBOR + margin, insurance and fees), sell after 1–10 years with a building-age discount, supply & demand, optional developer section, view map, PDF · **distressed deal test** · **similar listings** with possible distressed deals · **mortgage, year by year** (yearly cashflow, EIBOR scenarios) | 1.3.0 |
+| [**Villa Comparison Report**](skills/villa-comparison-report/README.md) | 2–4 villas / townhouses (or project names to look up) → side-by-side report: net BUA (garage and balconies out), net price with registration fee and commission, price per sqft of BUA and plot, cash until handover, years to completion, best value per row, analysis and bottom line, villa cards, PDF | 1.0.0 |
 | Airbnb / holiday home | coming soon | – |
 
 **Built into every calculator (v1.4):** distressed deal test for owner resales, similar listings with possible distressed deals, a mortgage section (off-plan and ready; off-plan also shows developer × bank deals such as ADCB × Ellington), and the same section order in all three. See each skill's `references/modules.md`.
