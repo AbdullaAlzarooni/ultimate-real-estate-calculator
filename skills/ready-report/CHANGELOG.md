@@ -1,5 +1,12 @@
 # Changelog — Ready Property Report
 
+## 1.4.0 — 3 Dec 2026
+- **Emirates Auction / villas:** `auction:{pct, fixed, label, how}` replaces the purchase fees (Emirates Auction: 3% + AED 15,000); `evCards` for your own evidence cards; new guide `references/villas-and-auctions.md`: how to get the site / affection plan (Kharetati, master developers, GIS DDA, Trakhees; owner-only, what to do without it), built-up area from Makani outlines, building age from Google Earth Pro / Esri Wayback, prices from DXB Interact plot sales, rents from Ejari leases, auction terms, aircraft noise.
+- **Abu Dhabi:** `emirate:"Abu Dhabi"` → DARI fees and labels, adinteract as the market source (`mktName`, `srcLine`).
+- **Equity release** section (`equityRelease`): cash you could take out of the property again, year by year.
+- **Dark PDF option** (`pdfDark:true`) for the client PDF and the live Download PDF.
+- Fixes: the live PDF no longer skips a strip between pages (one A4 page per capture); a report works when this unit is the only listing; service-charge note (`scNote`); price-trend wording (`priceTrend`); villa size line without inside / balcony; hidden rows when there is no data (asking bar, building age at 0%, furnished table); area-map buttons no longer change the buyer pick.
+
 ## 1.3.0 — 4 Nov 2026
 - **Distressed verdict, new rule** (`references/modules.md` → Distressed verdict): both objectives met = distressed (7% rental ROI + 10% below, as before); if only one passes: **15%+ below on price alone = distressed**, 12–15% = almost, and **9%+ rental ROI without the 10% discount = "High-yield deal, not distressed"**. New "Distressed deal?" card after the two objectives; the listings table tags "Yes · price" and "High yield".
 - Listings: "vs sold" shown with one decimal (14.7%) so it matches the tag; wider column.

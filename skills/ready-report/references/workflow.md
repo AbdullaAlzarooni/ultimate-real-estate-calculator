@@ -9,6 +9,9 @@ the user agrees. Record every number with its source + date pulled. Keep request
 - Ask about the optional **Developer section** (SKILL.md step 2b) before collecting data.
 
 ## 1. Read the unit (listing)
+Private villa in an older area, or an Emirates Auction / court-auction lot? Follow `villas-and-auctions.md`
+for the site plan, built-up area, age, plot-sales prices, Ejari rents and auction fees.
+
 Price, built-up size, balcony (→ inside size), unit type, furnished?, floor, parking, building, community.
 Then DLD Project Status: completion = the inspection that confirmed 100% built (`completedDate`, "YYYY-MM"),
 planned date (`plannedDate`), floors (`height`, full layout e.g. "B+G+4P+18+R · 23 floors"), units.

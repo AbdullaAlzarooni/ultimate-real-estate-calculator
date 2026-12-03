@@ -73,3 +73,18 @@ the section opens on the tab it belongs to. Photos go in `data/<name>-img/dev/` 
 `tenancy:{rent, until:"YYYY-MM-DD", src}` (with `distressed:true`) → "With the current tenant" card: next-12-months Rental ROI with the sitting tenant (`modules.md` → Current tenancy).
 `furn:{prem:0, Upsf:null, Usm:null, …}` → no furnished data for this building: the furnished option adds nothing and the unfurnished rows show "–".
 Listings: put this unit first with site `"me"` and id `"self"`, and set `listings.self:"self"`; its row uses the report's own numbers and is tagged "This unit".
+
+## Auction & villa fields (1.4.0, `villas-and-auctions.md`)
+`auction:{pct:3, fixed:15000, label:"Auction fees (3% + AED 15,000)", how:"Emirates Auction: 3% of the sale price + AED 15,000 …"}`
+→ replaces the DLD / agency fees in the costs table, the cash you put in and the maths.
+`evCards:(SRC,r,M)=>[["Sales · DLD (DXB Interact)","300 AED/sqft of plot","…"], …]` → your own evidence cards
+(title, value, explanation) instead of the standard ones; use it for plot-sales prices, Ejari rents, a built-up
+estimate and running costs.
+`completedDate:"2014-02"` → building age from the satellite history (minimum age).
+
+## Other new fields (1.4.0)
+`emirate:"Abu Dhabi"` → DARI fees and labels (2% registration + AED 875 e-services + 2% agency + VAT), "adinteract" as the market source.
+`mktName` (name of the sales source), `srcLine` (sources listed in the disclaimer), `priceTrend` (text after the 12-month price, e.g. "; prices have eased since late 2025"),
+`scNote` (where the service charge figure comes from, shown on its card).
+`equityRelease:true` or `{buyer, term, valuation, feePct}` → "Equity you could release" section after the mortgage: year by year, value, loan left, bank limit and cash you could take out after fees (`modules.md`).
+`pdfDark:true` → the client PDF and the live Download PDF print in dark colours.

@@ -1,11 +1,11 @@
 ---
 name: ready-report
-description: Build a client-ready Dubai/UAE ready (completed) property evaluation report (HTML page + PDF) from a listing (Bayut / Property Finder link or details), for cash or mortgage buyers. Use when someone wants to know if a ready apartment is fairly priced vs recent sales, its net rent and yield on their cash, what it could sell for after N years (market growth and building age), mortgage costs (UAE National / Resident / Non-resident, 1st or 2nd mortgage, fixed rate then EIBOR + margin), or wants a report like the "Binghatti Azure studio" example.
+description: Build a client-ready Dubai/UAE ready (completed) property evaluation report (HTML page + PDF) — also for private villas and Emirates Auction / court-auction lots — from a listing (Bayut / Property Finder link or details), for cash or mortgage buyers. Use when someone wants to know if a ready apartment is fairly priced vs recent sales, its net rent and yield on their cash, what it could sell for after N years (market growth and building age), mortgage costs (UAE National / Resident / Non-resident, 1st or 2nd mortgage, fixed rate then EIBOR + margin), or wants a report like the "Binghatti Azure studio" example.
 ---
 
 # Ready Property Report
 
-Version **1.3.0** (see `VERSION` and `CHANGELOG.md`).
+Version **1.4.0** (see `VERSION` and `CHANGELOG.md`).
 
 A report for a **ready unit on the resale market**: is the price fair vs what similar units in the building
 actually sold for, what does it rent for (unfurnished and furnished), the net yield on the cash you put in,
@@ -24,6 +24,7 @@ Read these before starting (all in `references/`):
 - `modules.md`   – optional modules (distressed deal, mortgage, market evidence, developer) and the section order
 - `data-schema.md` – every field of the data file
 - `developer-section.md` – the optional Developer section
+- `villas-and-auctions.md` – private villas in older areas and Emirates Auction lots (site plan, Makani, satellite age, plot sales, Ejari rents, auction fees)
 
 The build kit is in `kit/` (copy it to a working folder first – see step 0).
 

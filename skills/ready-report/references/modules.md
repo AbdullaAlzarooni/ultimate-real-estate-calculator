@@ -58,3 +58,12 @@ Sections without data are skipped and the numbers close up (the page numbers the
 
 ## Interactive area map (`INFRA_MAP`)
 One line in the data file switches on Location section B, the interactive map: `const INFRA_MAP={infra:"<folder>-img/infra-map"};`. `build.py` reads `data/<folder>/infra-layers.json`, inlines `tools/infra-map/infra-map.js` + `.css`, and lists `data/<folder>/img/...` in `<report>.files.txt`. Without a `img/base.webp` the map shows the Street map only (the public version). Section C (area news) fills itself from the map data. The examples ship with ready-made maps; a map for a new location is built separately, so for a new property leave the line out and the Location section closes up (A view map only).
+
+## Auction (Emirates Auction lots, 1.4.0)
+`auction:{pct, fixed, label, how}` swaps the purchase fees for the auction's terms (Emirates Auction real estate:
+3% + AED 15,000, balance in 10 days). Usually cash only. Follow `villas-and-auctions.md` for the evidence.
+
+## Equity release (1.4.0)
+`equityRelease:true` (or `{buyer, term, valuation, feePct}`) adds "Equity you could release" after the mortgage:
+for years 1–10, the property value (same growth and building-age maths as "What could happen"), the loan left,
+the bank's limit for the buyer type and the cash out after valuation, bank and registration fees.
