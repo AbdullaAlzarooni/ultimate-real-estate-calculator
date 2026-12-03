@@ -9,8 +9,10 @@ The collection has its own version; each calculator also has its own version and
 | Post-Handover Report | 1.4.0 ([changelog](skills/posthandover-report/CHANGELOG.md)) |
 | Ready Property Report | **1.4.0** ([changelog](skills/ready-report/CHANGELOG.md)) |
 | Villa Comparison Report | 1.0.0 ([changelog](skills/villa-comparison-report/CHANGELOG.md)) |
+| **Apartment Comparison Report** | **1.0.0 (new)** ([changelog](skills/apartment-comparison-report/CHANGELOG.md)) |
 | Airbnb / holiday home | coming soon |
 
+- **New calculator: Apartment Comparison Report.** 2–4 apartment projects side by side: project details, then per unit type the down payment with DLD and Oqood, price per sqft vs the area average and net yield at handover, best value per row, analysis, bottom line and PDF.
 - **Ready: Emirates Auction & villas.** Auction fee option (3% + AED 15,000), custom evidence cards, and the new guide `references/villas-and-auctions.md` (site / affection plan and who issues it, Makani built-up area, Google Earth Pro / Esri Wayback building age, DXB Interact plot sales, Ejari rents, auction terms).
 - **Ready:** Abu Dhabi fees and labels with the Abu Dhabi guide (`references/abu-dhabi.md`), equity release section, dark PDF option, live-PDF page fix and smaller fixes.
 - **Ready:** worked Emirates Auction example (`kit/data/example-auction-villa.js`, a court-auction villa with identifying details removed).

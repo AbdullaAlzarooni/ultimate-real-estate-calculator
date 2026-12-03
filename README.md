@@ -54,7 +54,19 @@ A Bayut / Property Finder listing → price vs recent sales, rent and yield, cas
 </tr>
 </table>
 
-<p align="center"><sub>Airbnb / holiday-home report: coming soon.</sub></p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="skills/apartment-comparison-report/README.md"><img src="docs/images/site/apartment-comparison.jpg" alt="Apartment Comparison Report"></a>
+<h3><a href="skills/apartment-comparison-report/README.md">Apartment Comparison Report</a> <sub>v1.0.0</sub></h3>
+2–4 apartment projects side by side → developer, handover, down payment and service charge, then unit type by unit type: down payment with fees, price per sqft vs the area and net yield at handover.
+</td>
+<td width="50%" valign="middle" align="center">
+<h3>Airbnb / holiday-home report</h3>
+<sub>Coming soon</sub>
+</td>
+</tr>
+</table>
 
 ## See it
 
@@ -83,7 +95,7 @@ Every report is one page your client can open on a phone, plus a PDF. A few sect
 **Built in everywhere:** distressed deal test for owner resales · similar listings with possible distressed deals · mortgage (with developer × bank deals) · supply &amp; demand · view map and interactive area map · English and Arabic labels · light and dark themes.
 
 ## What's new in v1.8
-- **New calculator: Villa Comparison Report.** 2–4 villas side by side with a verdict, winner cards, an analysis and a bottom line.
+- **Two new calculators: Villa Comparison Report and Apartment Comparison Report.** 2–4 villas, or 2–4 apartment projects unit type by unit type, side by side with a verdict, winner cards, an analysis and a bottom line.
 - **Emirates Auction &amp; private villas** in the Ready report: auction fees (3% + AED 15,000), your own evidence cards, a worked court-auction example, and a step-by-step guide (site / affection plan, Makani built-up area, Google Earth Pro / Esri building age, plot sales, Ejari rents).
 - **Ready:** Abu Dhabi fees and labels with an Abu Dhabi guide, equity release, a dark PDF option and a fix for the live PDF.
 
@@ -148,6 +160,8 @@ Ask for a report and attach what you have, for example:
 > Make a ready property report for this unit *(paste a Bayut or Property Finder listing link)*
 
 > Compare these villas: Bayn, Palm Springs and Avelia 4-beds *(or give the prices, areas and payment plans)*
+
+> Compare these apartment launches: Downtown Residences, Binghatti Aquarise and Canal Heights *(or attach the price lists)*
 
 > Check this Emirates Auction villa *(paste the lot link and attach the site plan if you have it)*
 
