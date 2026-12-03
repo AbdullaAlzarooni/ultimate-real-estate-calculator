@@ -15,7 +15,7 @@ dark A4 PDF.
 Read first: `references/workflow.md` and `references/data-schema.md`.
 
 ## Golden rules
-1. **Answers, not a calculator.** The user gives the projects (or asks you to look them up); you return the report.
+1. **You do the research.** The user names the projects (or just an area); you find prices, sizes, payment plans, escrow / DLD project numbers, service charges and the area averages yourself, then return the report. Ask only for what can't be found.
 2. **Never invent data**, and never use Property Monitor. Area averages come from official transactions (DXB Interact / DLD, Bayut; adinteract + adxinteract in Abu Dhabi).
 3. **Facts, not advice.** The bottom line says who wins on what.
 4. **Look at every PDF page before sending.**

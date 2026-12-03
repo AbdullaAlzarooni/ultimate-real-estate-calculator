@@ -1,12 +1,24 @@
 # Workflow
 
-1. **Collect the projects** (2–4) and the unit types to compare. Either the user gives the numbers, or look them up:
-   developer price list / brochure / sales offer, Property Finder new projects, Reelly, the developer's site.
-   Per project: developer, handover, escrow (DLD project) number, down payment %, Oqood fee, expected service charge,
-   amenities count, quality score (your judgement, out of 10), location advantages, design. Per unit: status, size, price.
+**You do the research.** The user usually gives only the project names (sometimes not even that, just an area and
+a budget). Find everything yourself and tell the user what you are reading as you go. Ask only for what can't be found.
+
+1. **Projects and units** (2–4 projects, the unit types they sell):
+   - Price list / sizes / payment plan / handover: the developer's site and price list, Property Finder new projects,
+     Reelly, Bayut / Property Finder developer listings. Use the developer's starting price per unit type, same size range.
+   - **Escrow / DLD project number:** DLD Real Estate Project Status (search the project name; it gives the project
+     number, escrow account, % built and DLD completion date) or the project page on DXB Interact. "EOI" when the
+     project isn't registered yet (no number).
+   - Down payment % and Oqood fee: the payment plan / sales offer (Oqood is usually AED 5,000 ± admin; DLD 4% is added).
+   - Expected service charge: the developer or Reelly; else the DLD Service Charge Index for a similar finished
+     building by the same developer in the area (say it's an estimate).
+   - Amenities (count), location advantages, design (floors, architecture), lifestyle: the brochure / project page.
+   - Developer reputation and quality score out of 10: your judgement from the developer's track record (handed-over
+     projects, delays on DLD) and the specification; say it is a judgement.
 2. **Area averages per unit type** (last 3 months, same area, same type): number of deals, average price, price per
-   sqft, average rent and rent growth over 12 months. Dubai: DXB Interact (DLD) + Bayut; Abu Dhabi: adinteract + adxinteract.
-   Never use Property Monitor. Never invent a number; if a figure is missing, say so in `notes`.
+   sqft, average rent and 12-month rent growth. Dubai: DXB Interact (DLD) + Bayut transactions; Abu Dhabi:
+   adinteract + adxinteract. Read every page. Never use Property Monitor. Never invent a number: if a figure is
+   missing, say so in `notes`.
 3. Copy `data/example-business-bay.js` to `data/<name>.js` and fill it (`references/data-schema.md`).
 4. `python3 build.py data/<name>.js` → `<name>.html`; open it, no console errors, hand-check one unit.
 5. **PDF** (dark print, A4):
