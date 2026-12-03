@@ -24,6 +24,7 @@ Read these before starting (all in `references/`):
 - `modules.md`   – optional modules (distressed deal, mortgage, market evidence, developer) and the section order
 - `data-schema.md` – every field of the data file
 - `developer-section.md` – the optional Developer section
+- `abu-dhabi.md` – Abu Dhabi properties: DARI fees, adinteract + adxinteract (always both), rents, service charge, supply
 - `villas-and-auctions.md` – private villas in older areas and Emirates Auction lots (site plan, Makani, satellite age, plot sales, Ejari rents, auction fees)
 
 The build kit is in `kit/` (copy it to a working folder first – see step 0).
