@@ -2,17 +2,6 @@
 
 The collection has its own version; each calculator also has its own version and changelog.
 
-## v1.9 — 3 Dec 2026
-| Calculator | Version |
-|---|---|
-| Off-plan Report | 1.6.0 ([changelog](skills/offplan-report/CHANGELOG.md)) |
-| Post-Handover Report | 1.4.0 ([changelog](skills/posthandover-report/CHANGELOG.md)) |
-| Ready Property Report | **1.4.1** ([changelog](skills/ready-report/CHANGELOG.md)) |
-| Villa Comparison Report | 1.0.0 ([changelog](skills/villa-comparison-report/CHANGELOG.md)) |
-| Airbnb / holiday home | coming soon |
-
-- **Ready:** worked Emirates Auction example (`kit/data/example-auction-villa.js`, court-auction villa with identifying details removed) and the Abu Dhabi guide (`references/abu-dhabi.md`).
-
 ## v1.8 — 3 Dec 2026
 | Calculator | Version |
 |---|---|
@@ -23,7 +12,8 @@ The collection has its own version; each calculator also has its own version and
 | Airbnb / holiday home | coming soon |
 
 - **Ready: Emirates Auction & villas.** Auction fee option (3% + AED 15,000), custom evidence cards, and the new guide `references/villas-and-auctions.md` (site / affection plan and who issues it, Makani built-up area, Google Earth Pro / Esri Wayback building age, DXB Interact plot sales, Ejari rents, auction terms).
-- **Ready:** Abu Dhabi fees and labels, equity release section, dark PDF option, live-PDF page fix and smaller fixes.
+- **Ready:** Abu Dhabi fees and labels with the Abu Dhabi guide (`references/abu-dhabi.md`), equity release section, dark PDF option, live-PDF page fix and smaller fixes.
+- **Ready:** worked Emirates Auction example (`kit/data/example-auction-villa.js`, a court-auction villa with identifying details removed).
 
 ## v1.7 — 3 Dec 2026
 | Calculator | Version |

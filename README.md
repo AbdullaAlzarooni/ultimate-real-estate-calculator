@@ -1,54 +1,93 @@
-# The Ultimate Real Estate Calculator
+<p align="center">
+  <img src="docs/images/site/banner.jpg" alt="The Ultimate Real Estate Calculator: Claude skills for Dubai and Abu Dhabi property reports">
+</p>
 
-[![Latest: v1.9](https://img.shields.io/badge/latest-v1.9-2ea44f)](https://github.com/AbdullaAlzarooni/ultimate-real-estate-calculator/releases/latest)
+<p align="center">
+  <a href="https://github.com/AbdullaAlzarooni/ultimate-real-estate-calculator/releases/latest"><img src="https://img.shields.io/badge/latest-v1.8-2ea44f" alt="Latest: v1.8"></a>
+  <img src="https://img.shields.io/badge/Claude-skills-d97757" alt="Claude skills">
+  <img src="https://img.shields.io/badge/markets-Dubai%20%C2%B7%20Abu%20Dhabi-4f7099" alt="Dubai and Abu Dhabi">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-free%20to%20use%2C%20no%20resale-555" alt="License"></a>
+</p>
 
-**Version 1.9** · [Changelog](CHANGELOG.md) · [Releases](https://github.com/AbdullaAlzarooni/ultimate-real-estate-calculator/releases)
+<p align="center">
+  <b>Turn any UAE property deal into a client-ready report.</b><br>
+  Real market data · clear verdicts · every calculation shown · a branded PDF for your client.
+</p>
 
-by **Abdulla Alzarooni** · Real Estate with Abdulla Alzarooni ·
-[Instagram](https://www.instagram.com/abdulla.al.zarooni)
+<p align="center">
+  <a href="#the-calculators">Calculators</a> ·
+  <a href="#see-it">See it</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#install-guide-step-by-step">Install</a> ·
+  <a href="#whats-new-in-v18">What's new</a> ·
+  <a href="CHANGELOG.md">Changelog</a>
+</p>
 
-A set of **Claude skills** that turn Dubai / UAE property deals into **client-ready reports** —
-real market data, clear verdicts, every calculation shown. Install once, get every calculator,
-and new ones arrive with a single update.
+<br>
+
+## The calculators
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="skills/offplan-report/README.md"><img src="docs/images/site/offplan.jpg" alt="Off-plan Report"></a>
+<h3><a href="skills/offplan-report/README.md">Off-plan Report</a> <sub>v1.6.0</sub></h3>
+Sales offer, brochure or a Reelly / GenieMap link → profit at handover, yield, what-ifs, supply &amp; demand, payment plan, view map, area map, mortgage with developer × bank deals, distressed deal test.
+</td>
+<td width="50%" valign="top">
+<a href="skills/posthandover-report/README.md"><img src="docs/images/site/post-handover.jpg" alt="Post-Handover Report"></a>
+<h3><a href="skills/posthandover-report/README.md">Post-Handover Report</a> <sub>v1.4.0</sub></h3>
+Post-handover plans (60/40, 50/50…) → does the rent cover the instalments after handover, monthly top-up, yield on your cash, empty-months slider, distressed deal test.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="skills/ready-report/README.md"><img src="docs/images/site/ready.jpg" alt="Ready Property Report"></a>
+<h3><a href="skills/ready-report/README.md">Ready Property Report</a> <sub>v1.4.0</sub></h3>
+A Bayut / Property Finder listing → price vs recent sales, rent and yield, cash or mortgage (fixed rate then EIBOR), sale after 1–10 years, equity release. Also <b>Emirates Auction lots and private villas</b>, and Abu Dhabi.
+</td>
+<td width="50%" valign="top">
+<a href="skills/villa-comparison-report/README.md"><img src="docs/images/site/villa-comparison.jpg" alt="Villa Comparison Report"></a>
+<h3><a href="skills/villa-comparison-report/README.md">Villa Comparison Report</a> <sub>v1.0.0</sub></h3>
+2–4 villas or townhouses side by side → net built-up area, price + fees, price per sqft of BUA and plot, cash until handover, years to completion, the best value in every row.
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>Airbnb / holiday-home report: coming soon.</sub></p>
 
 ## See it
-An example report (Binghatti Starfall studio, Al Jaddaf). Every number links back to its source and
-all the maths is shown step by step.
 
-<p><img src="docs/images/verdict.jpg" width="420" alt="Verdict: profit at handover and net rent"></p>
+Every report is one page your client can open on a phone, plus a PDF. A few sections:
 
-<img src="docs/images/deal-checks.jpg" alt="Four deal checks and where the price sits">
+<table>
+<tr>
+<td width="50%" valign="top"><img src="docs/images/site/deal-checks.jpg" alt="Deal checks"><p align="center"><b>Is it a good deal?</b><br><sub>Four quick checks and where the price sits</sub></p></td>
+<td width="50%" valign="top"><img src="docs/images/site/mortgage-years.jpg" alt="Mortgage year by year"><p align="center"><b>Mortgage, month by month</b><br><sub>What is left each month after the loan, fixed rate then EIBOR</sub></p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="docs/images/site/auction-test.jpg" alt="Distressed deal test"><p align="center"><b>Distressed deal test</b><br><sub>Here on a Dubai Courts villa auction</sub></p></td>
+<td width="50%" valign="top"><img src="docs/images/site/villa-table.jpg" alt="Villa comparison table"><p align="center"><b>Villas side by side</b><br><sub>The best value in every row, in English and Arabic</sub></p></td>
+</tr>
+<tr>
+<td colspan="2"><img src="docs/images/site/area-map.jpg" alt="Interactive area map"><p align="center"><b>Interactive area map</b><br><sub>Metro and rail (built and planned), 215 community areas with news, schools, hospitals and drive times</sub></p></td>
+</tr>
+</table>
 
-<img src="docs/images/view-map-gis.jpg" alt="View map: what each side of the building faces">
+## How it works
 
-**New in v1.9:** a worked Emirates Auction example (court-auction villa) and the Abu Dhabi guide in the Ready Property Report.
-
-**In v1.8: Emirates Auction & villas** in the Ready Property Report: auction fees (3% + AED 15,000), your own evidence cards, and a new guide for private villas and court-auction lots (site / affection plan, Makani built-up area, Google Earth Pro / Esri satellite age, plot sales, Ejari rents). Also Abu Dhabi fees, equity release and a dark PDF option.
-
-**In v1.7: Villa Comparison Report.** Compare 2–4 villas or townhouses side by side (net built-up area, price + fees, price per sqft of BUA and plot, cash until handover, years to completion) and get a client-ready report and PDF.
-
-<img src="docs/images/villa-comparison.jpg" width="560" alt="Villa comparison report: verdict and comparison table">
-
-**In v1.6:** a new distressed rule (15% below on price alone, or a "high-yield deal" when only the rent is strong), a Download PDF that follows your on-screen settings, and a fuller client PDF with the location pages.
-
-**Since v1.5: an interactive area map** in every report: roads, metro and rail (built and planned), 215 community areas with cards and news, places, schools and hospitals, search, and drive times to the nearest places, in English and Arabic.
-
-<img src="docs/images/area-map.jpg" alt="Interactive area map: roads, rail and places around the property">
-
-More screenshots on the [Off-plan Report](skills/offplan-report/README.md#see-it) and [Ready Property Report](skills/ready-report/README.md#see-it) pages.
-
-## Calculators
-| Calculator | What it does | Version |
+| 1 · Give Claude the deal | 2 · Claude does the research | 3 · You get the report |
 |---|---|---|
-| [**Off-plan Report**](skills/offplan-report/README.md) | Sales offer / brochure / Reelly or GenieMap link → full off-plan evaluation (profit at handover, yield, what-ifs, supply & demand, optional developer section, payment plan, view map, location, PDF) · **distressed deal test** for resales · **similar listings** with possible distressed deals · **mortgage** with developer × bank deals (e.g. ADCB × Ellington) | 1.6.0 |
-| [**Post-Handover Report**](skills/posthandover-report/README.md) | Units on a post-handover payment plan (60/40, 50/50…) → everything in the off-plan report plus: does the rent cover the instalments after handover, monthly top-up, yield on your cash, empty-months slider · **distressed deal test** for resales · **similar listings** with possible distressed deals (no mortgage: it doesn't apply to post-handover plans) | 1.4.0 |
-| [**Ready Property Report**](skills/ready-report/README.md) | Bayut / Property Finder listing of a ready unit → price vs size-matched recent sales in the building, rent (unfurnished / furnished) and yield on your cash, **cash or mortgage** (UAE National / Resident / Non-resident, 1st or 2nd mortgage, fixed rate then EIBOR + margin, insurance and fees), sell after 1–10 years with a building-age discount, supply & demand, optional developer section, view map, PDF · **distressed deal test** · **similar listings** with possible distressed deals · **mortgage, year by year** (yearly cashflow, EIBOR scenarios) · **Emirates Auction lots & private villas** (auction fees, site plan, Makani built-up area, plot sales) · Abu Dhabi · equity release | 1.4.1 |
-| [**Villa Comparison Report**](skills/villa-comparison-report/README.md) | 2–4 villas / townhouses (or project names to look up) → side-by-side report: net BUA (garage and balconies out), net price with registration fee and commission, price per sqft of BUA and plot, cash until handover, years to completion, best value per row, analysis and bottom line, villa cards, PDF | 1.0.0 |
-| Airbnb / holiday home | coming soon | – |
+| Attach a sales offer or brochure, paste a Bayut / Property Finder link, or just name the projects. | It reads the official sales and rents (DLD via DXB Interact, Bayut, ADREC for Abu Dhabi), the developer's documents and the maps, and never invents a number. | A finished report page and a client PDF with your name, logo and WhatsApp. Every number links to its source and every calculation is shown. |
 
-**Built into every calculator (v1.4):** distressed deal test for owner resales, similar listings with possible distressed deals, a mortgage section (off-plan and ready; off-plan also shows developer × bank deals such as ADCB × Ellington), and the same section order in all three. See each skill's `references/modules.md`.
+**Built in everywhere:** distressed deal test for owner resales · similar listings with possible distressed deals · mortgage (with developer × bank deals) · supply &amp; demand · view map and interactive area map · English and Arabic labels · light and dark themes.
 
-<p><img src="docs/images/distressed-test.jpg" width="49%" alt="Distressed deal test"> <img src="docs/images/offplan-mortgage.jpg" width="49%" alt="Mortgage with a developer x bank deal"></p>
+## What's new in v1.8
+- **New calculator: Villa Comparison Report.** 2–4 villas side by side with a verdict, winner cards, an analysis and a bottom line.
+- **Emirates Auction &amp; private villas** in the Ready report: auction fees (3% + AED 15,000), your own evidence cards, a worked court-auction example, and a step-by-step guide (site / affection plan, Makani built-up area, Google Earth Pro / Esri building age, plot sales, Ejari rents).
+- **Ready:** Abu Dhabi fees and labels with an Abu Dhabi guide, equity release, a dark PDF option and a fix for the live PDF.
+
+Full history in the [changelog](CHANGELOG.md).
 
 ## Install guide (step by step)
 Takes about 15 minutes the first time. Built and tested on **macOS**; Windows and Linux should work but
@@ -107,6 +146,10 @@ Ask for a report and attach what you have, for example:
 > Make a post-handover report for this 60/40 plan *(attach the sales offer)*
 
 > Make a ready property report for this unit *(paste a Bayut or Property Finder listing link)*
+
+> Compare these villas: Bayn, Palm Springs and Avelia 4-beds *(or give the prices, areas and payment plans)*
+
+> Check this Emirates Auction villa *(paste the lot link and attach the site plan if you have it)*
 
 The first time, Claude asks a few setup questions and saves the answers so it never asks again:
 - **your details** for the report footer: name, company, BRN, WhatsApp, social links (anything you skip is hidden)
