@@ -1,5 +1,9 @@
 # Changelog — Ready Property Report
 
+## 1.4.1 — 3 Dec 2026
+- Worked auction example `kit/data/example-auction-villa.js` (court-auction villa, identifying details removed), linked from `references/villas-and-auctions.md`.
+- The Abu Dhabi guide (`references/abu-dhabi.md`) is now part of the skill.
+
 ## 1.4.0 — 3 Dec 2026
 - **Emirates Auction / villas:** `auction:{pct, fixed, label, how}` replaces the purchase fees (Emirates Auction: 3% + AED 15,000); `evCards` for your own evidence cards; new guide `references/villas-and-auctions.md`: how to get the site / affection plan (Kharetati, master developers, GIS DDA, Trakhees; owner-only, what to do without it), built-up area from Makani outlines, building age from Google Earth Pro / Esri Wayback, prices from DXB Interact plot sales, rents from Ejari leases, auction terms, aircraft noise.
 - **Abu Dhabi:** `emirate:"Abu Dhabi"` → DARI fees and labels, adinteract as the market source (`mktName`, `srcLine`).

@@ -1,5 +1,9 @@
 # Villas & auctions (Emirates Auction Form)
 
+**Worked example:** `kit/data/example-auction-villa.js`: a real Dubai Courts villa auction (Al Twar 3, Nov 2026)
+with the lot number, address, parcel and Makani numbers and photos removed. Copy it for your next auction:
+`python3 build.py data/example-auction-villa.js`.
+
 Use this guide for **private villas in older areas** (Al Twar, Mirdif, Jumeirah, Al Barsha villas…) and for
 **court / bank auctions** on Emirates Auction. The Ready report handles both: turn on the auction fee option and
 add your own evidence cards (`data-schema.md` → Auction & villa fields).
