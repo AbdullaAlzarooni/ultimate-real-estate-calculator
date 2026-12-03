@@ -22,7 +22,7 @@ and builds the report.
 ## See it
 Example: Binghatti Starfall studio, Al Jaddaf (from a brochure).
 
-<p><img src="../../docs/images/verdict.jpg" width="420" alt="Verdict"></p>
+<img src="../../docs/images/verdict.jpg" alt="Verdict">
 
 **Is it a good deal?** Four quick checks and where the price sits
 
