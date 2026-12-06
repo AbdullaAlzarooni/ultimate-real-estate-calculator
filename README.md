@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/AbdullaAlzarooni/ultimate-real-estate-calculator/releases/latest"><img src="https://img.shields.io/badge/latest-v1.8-2ea44f" alt="Latest: v1.8"></a>
+  <a href="https://github.com/AbdullaAlzarooni/ultimate-real-estate-calculator/releases/latest"><img src="https://img.shields.io/badge/latest-v1.9-2ea44f" alt="Latest: v1.9"></a>
   <img src="https://img.shields.io/badge/Claude-skills-d97757" alt="Claude skills">
   <img src="https://img.shields.io/badge/markets-Dubai%20%C2%B7%20Abu%20Dhabi-4f7099" alt="Dubai and Abu Dhabi">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-free%20to%20use%2C%20no%20resale-555" alt="License"></a>
@@ -19,7 +19,7 @@
   <a href="#see-it">See it</a> ·
   <a href="#how-it-works">How it works</a> ·
   <a href="#install-guide-step-by-step">Install</a> ·
-  <a href="#whats-new-in-v18">What's new</a> ·
+  <a href="#whats-new-in-v19">What's new</a> ·
   <a href="CHANGELOG.md">Changelog</a>
 </p>
 
@@ -61,9 +61,10 @@ A Bayut / Property Finder listing → price vs recent sales, rent and yield, cas
 <h3><a href="skills/apartment-comparison-report/README.md">Apartment Comparison Report</a> <sub>v1.0.0</sub></h3>
 2–4 apartment projects side by side → developer, handover, down payment and service charge, then unit type by unit type: down payment with fees, price per sqft vs the area and net yield at handover.
 </td>
-<td width="50%" valign="middle" align="center">
-<h3>Airbnb / holiday-home report</h3>
-<sub>Coming soon</sub>
+<td width="50%" valign="top">
+<a href="skills/airbnb-report/README.md"><img src="docs/images/site/airbnb.jpg" alt="Airbnb Report"></a>
+<h3><a href="skills/airbnb-report/README.md">Airbnb Report</a> <sub>v1.0.0</sub></h3>
+Dubai or Abu Dhabi apartment as a holiday home → 52 weeks of real Airbnb rates, measured occupancy, every real cost, 4 cases from today's market to a fact-based upside, Airbnb vs long term.
 </td>
 </tr>
 </table>
@@ -93,6 +94,9 @@ Every report is one page your client can open on a phone, plus a PDF. A few sect
 | Attach a sales offer or brochure, paste a Bayut / Property Finder link, or just name the projects. | It reads the official sales and rents (DLD via DXB Interact, Bayut, ADREC for Abu Dhabi), the developer's documents and the maps, and never invents a number. | A finished report page and a client PDF with your name, logo and WhatsApp. Every number links to its source and every calculation is shown. |
 
 **Built in everywhere:** distressed deal test for owner resales · similar listings with possible distressed deals · mortgage (with developer × bank deals) · supply &amp; demand · view map and interactive area map · English and Arabic labels · light and dark themes.
+
+## What's new in v1.9
+- **New calculator: Airbnb Report** (Dubai and Abu Dhabi). 52 weeks of real Airbnb nightly rates, occupancy from Airbnb's host page, every real cost (15.5% Airbnb fee, management, maintenance, tourism fee, service charge, furniture), 4 cases (Market, Well-managed, High occupancy, Upside), real peak-week and normal-week listings, Airbnb vs long-term rent, mortgage and equity release.
 
 ## What's new in v1.8
 - **Two new calculators: Villa Comparison Report and Apartment Comparison Report.** 2–4 villas, or 2–4 apartment projects unit type by unit type, side by side with a verdict, winner cards, an analysis and a bottom line.

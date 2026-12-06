@@ -2,6 +2,18 @@
 
 The collection has its own version; each calculator also has its own version and changelog.
 
+## v1.9 — 6 Dec 2026
+| Calculator | Version |
+|---|---|
+| Off-plan Report | 1.6.0 ([changelog](skills/offplan-report/CHANGELOG.md)) |
+| Post-Handover Report | 1.4.0 ([changelog](skills/posthandover-report/CHANGELOG.md)) |
+| Ready Property Report | 1.4.0 ([changelog](skills/ready-report/CHANGELOG.md)) |
+| Villa Comparison Report | 1.0.0 ([changelog](skills/villa-comparison-report/CHANGELOG.md)) |
+| Apartment Comparison Report | 1.0.0 ([changelog](skills/apartment-comparison-report/CHANGELOG.md)) |
+| **Airbnb Report** | **1.0.0 (new)** ([changelog](skills/airbnb-report/CHANGELOG.md)) |
+
+- **New calculator: Airbnb Report** for Dubai and Abu Dhabi apartments (ready, off-plan, post-handover; cash or mortgage): 52 weeks of real Airbnb rates (top 75% of each week), occupancy from Airbnb's host page, every real cost incl. the 15.5% Airbnb fee and the tourism fee (Abu Dhabi 6% · Dubai Tourism Dirham), 4 cases, peak-week and normal-week listings, Airbnb vs long term, equity release. Example: an off-plan 2-bed + maid on Yas Island.
+
 ## v1.8 — 3 Dec 2026
 | Calculator | Version |
 |---|---|

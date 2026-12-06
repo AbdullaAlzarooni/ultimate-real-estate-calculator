@@ -1,0 +1,110 @@
+<div class="wrap">
+  <nav class="toc" aria-label="Sections">
+    <a href="#hero-row">Verdict</a><a href="#cases">4 cases</a><a href="#dist" data-opt="dist">Distressed test</a><a href="#rates">Nightly rates</a><a href="#money">Money in</a><a href="#costs">Income &amp; costs</a><a href="#mort">Mortgage</a><a href="#lt">Airbnb vs long term</a><a href="#eq">Equity release</a><a href="#sd" data-opt="sd">Supply &amp; demand</a><a href="#comfort-sec" data-opt="comfort-sec">Location</a><a href="#maths">The maths</a>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-top">
+      @@THEME_SW@@
+      <div class="eyebrow" id="eyebrow">Airbnb evaluation</div>
+      <h1 id="h-title"></h1>
+      <p class="metaline" id="h-meta"></p>
+    </div>
+    <div class="hero-row" id="hero-row">
+      <figure class="hero-img" id="hero-img">@@HERO_SLIDES@@<button type="button" class="gnav gprev" aria-label="Previous photo">‹</button><button type="button" class="gnav gnext" aria-label="Next photo">›</button><div class="gdots" id="gdots"></div><figcaption id="hero-credit"></figcaption></figure>
+      <aside class="verdict" id="verdict"></aside>
+    </div>
+  </header>
+
+  <div class="controls">
+    <span class="ctl-lab">Show results for</span>
+    <div class="selrow"><span class="seg-lab">Buying</span><div class="seg" id="sel-mode" role="group" aria-label="Purchase type"></div></div>
+    <div class="selrow" id="mg-row"><span class="seg-lab">Mortgage</span><div class="seg" id="sel-mort" role="group" aria-label="Mortgage"></div><div class="seg" id="sel-res" role="group" aria-label="Buyer status"></div></div>
+    <div class="selrow mrow ab-sl">
+      <label class="sl">Nightly rate <input class="numin" type="number" id="rate-n" step="10" min="200" max="10000"> AED <b id="rate-out"></b></label>
+      <label class="sl occsl upsl">Nightly rate rise (what if) <input type="range" id="up" min="0" max="60" step="5"> <b id="up-out"></b></label>
+      <label class="sl occsl">Occupancy <input type="range" id="occ" min="6" max="29" step="1"> <b id="occ-out"></b></label>
+      <label class="sl">Management <input class="numin" type="number" id="mg-n" step="0.5" min="0" max="40"> %</label>
+      <label class="sl">Maintenance <input class="numin" type="number" id="mt-n" step="0.5" min="0" max="10"> %</label>
+    </div>
+    <div class="selrow mrow" id="vac-row" hidden>
+      <label class="sl vac">Empty months after handover <input class="numin" type="number" id="vac-n" step="1" min="0" max="24"> <input type="range" id="vac" min="0" max="24" step="1"></label>
+      <span class="small" id="vac-out"></span>
+    </div>
+    <p class="small" id="ctl-note"></p>
+    <div class="pdfrow"><button type="button" class="pdfbtn recbtn" id="rec-btn">★ Recommended view</button><a class="pdfbtn" id="pdf-btn" href="@@PDF@@" download>⬇ Download PDF</a><span class="small" id="pdf-msg"></span></div>
+  </div>
+
+  <section id="cases">
+    <h2><span class="secn"></span>The 4 cases <small>net yield on the cash you put in</small></h2>
+    <p class="lede" id="cases-lede"></p>
+    <div class="cases ab-cases" id="case-cards"></div>
+    <div class="card ab-up" id="upside-box"></div>
+  </section>
+
+    <section id="dist" hidden>
+    <h2><span class="secn"></span>Distressed deal test <small id="dist-sub">owner resale · against this project's own sales</small></h2>
+    <div class="checks ab3" id="dist-checks"></div>
+    <p class="small" id="dist-note"></p>
+  </section>
+
+  <section id="rates">
+    <h2><span class="secn"></span>Nightly rates across the year <small id="rates-sub">52 weeks · Airbnb</small></h2>
+    <p class="lede" id="rates-lede"></p>
+    <div class="card"><div id="rate-chart" class="ab-chart"></div><p class="small" id="rate-note"></p></div>
+    <h3 class="s2-sub" id="pk-h">Peak-week listings <small id="pk-sub"></small></h3>
+    <div class="cmp" id="pk"></div>
+    <p class="small" id="pk-note"></p>
+    <h3 class="s2-sub" id="cmp-h">Standard-week listings <small id="cmp-sub"></small></h3>
+    <div class="cmp" id="cmp"></div>
+    <p class="small" id="cmp-note"></p>
+    <h3 class="s2-sub">All 52 weeks <small id="t52-sub"></small></h3>
+    <div class="t52box"><div class="tbl-wrap"><table id="t52" class="short"></table></div><div class="t52fade" id="t52-fade"><button type="button" class="t52pill" id="t52-more" aria-expanded="false">↓ Show all 52 weeks</button></div></div>
+    <div class="t52less" id="t52-lessrow" hidden><button type="button" class="t52pill" id="t52-less">↑ Show fewer weeks</button></div>
+    <p class="small" id="t16-note"></p>
+  </section>
+
+  <section id="money">
+    <h2><span class="secn"></span>Money in <small>purchase costs and cash you put in</small></h2>
+    <div class="g2"><div class="tbl-wrap"><table id="t-buy"></table></div><div class="tbl-wrap"><table id="t-plan"></table></div></div>
+    <div class="checks ab3" id="phpp-cards" hidden></div>
+    <p class="small" id="money-note"></p>
+  </section>
+
+  <section id="costs">
+    <h2><span class="secn"></span>Income &amp; costs <small>per year</small></h2>
+    <div class="tbl-wrap"><table id="t-inc"></table></div>
+    <p class="small" id="costs-note"></p>
+  </section>
+
+  <section id="mort">
+    <h2><span class="secn"></span>Mortgage <small id="mort-sub"></small></h2>
+    <div class="tbl-wrap"><table id="t-mort"></table></div>
+    <p class="small" id="mort-note"></p>
+  </section>
+
+  <section id="lt">
+    <h2><span class="secn"></span>Airbnb vs long term <small>same unit, rented yearly instead</small></h2>
+    <div class="checks ab2" id="lt-cards"></div>
+    <p class="small" id="lt-note"></p>
+  </section>
+
+  <section id="eq">
+    <h2><span class="secn"></span>Equity you could release <small>optional · cash-out mortgage on this unit later</small></h2>
+    <div class="tbl-wrap"><table id="t-eq"></table></div>
+    <p class="small" id="eq-note"></p>
+  </section>
+
+  @@SD@@
+
+  @@LOC@@
+
+  <section id="maths">
+    <h2><span class="secn"></span>The maths, step by step <small id="steps-sub">same formulas as your Airbnb sheet</small></h2>
+    <div class="steps" id="steps"></div>
+    <div class="card"><h3 style="font-size:16px;margin-bottom:8px">Sources &amp; assumptions</h3><ul class="rlist" id="sources"></ul></div>
+  </section>
+
+  <footer id="foot"></footer>
+  <div class="pv" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer"><button type="button" class="pv-x" aria-label="Close">×</button><button type="button" class="pv-nav pv-prev" aria-label="Previous photo">‹</button><img id="lb-img" alt=""><button type="button" class="pv-nav pv-next" aria-label="Next photo">›</button><div class="pv-cap" id="lb-cap"></div></div>
+</div>
