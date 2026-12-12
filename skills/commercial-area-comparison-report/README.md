@@ -2,6 +2,8 @@
 
 <p><img src="https://img.shields.io/badge/version-1.0.0-2ea44f" alt="Version 1.0.0"></p>
 
+<img src="../../docs/images/site/commercial-area.jpg" alt="Commercial Area Comparison Report: Dubai communities for shops and offices">
+
 Which Dubai community is best for a **shop** or an **office**? One page compares the communities side by side:
 
 - **Prices and rents:** median price and rent per sqft, gross yield and the change from last year, for shops and offices separately (Bayut DLD transactions).
