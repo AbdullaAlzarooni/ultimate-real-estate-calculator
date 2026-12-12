@@ -1,0 +1,295 @@
+<title>Commercial Area Comparison</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700&display=swap">
+<style>
+/* Layout: espresso masthead, control strip, one wide ledger table that scrolls sideways inside its own box; row click opens notes */
+:root{
+  --bg:#F6F4F1; --panel:#FFFFFF; --surface-2:#F1EDE7; --ink:#2A211C; --muted:#6E645C; --line:#E4DED6;
+  --espresso:#2A211C; --gold:#A8834A; --gold-soft:#F3EBDD; --on-espresso:#F6EFE4;
+  --good:#1E7A46; --good-bg:#D6F0E0; --bad:#B4322C; --bad-bg:#F9DEDB;
+  --ga-bg:#EFE6D8; --ga-fg:#6B4F2A; --ga-ln:#C9A56A;
+  --gs-bg:#DFE9F5; --gs-fg:#2C4F73; --gs-ln:#5B86B5;
+  --go-bg:#E9E3F4; --go-fg:#4E3D7A; --go-ln:#8A72BE;
+  --gu-bg:#E2EFE5; --gu-fg:#2F5A3B; --gu-ln:#6FA67E;
+  --gr-bg:#F4ECDA; --gr-fg:#7A5A22; --gr-ln:#C9A55C;
+  --gp-bg:#F6E4D6; --gp-fg:#7A4320; --gp-ln:#D08B57;
+  --f-display:"Montserrat","Inter",system-ui,sans-serif; --f-body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#17120F; --panel:#211A16; --surface-2:#2A211C; --ink:#F1EAE2; --muted:#B4A89C; --line:#3A302A;
+  --espresso:#0F0B09; --gold:#D3AD6E; --gold-soft:#3A2E1E; --on-espresso:#F6EFE4;
+  --good:#8FD9AE; --good-bg:#1B3627; --bad:#F08A80; --bad-bg:#3D1C1A;
+  --ga-bg:#2E261D; --ga-fg:#E3C99A; --ga-ln:#A8834A;
+  --gs-bg:#1E2A38; --gs-fg:#A9C6E6; --gs-ln:#5B86B5;
+  --go-bg:#28223A; --go-fg:#C6B6EC; --go-ln:#8A72BE;
+  --gu-bg:#1E2E23; --gu-fg:#A9D6B5; --gu-ln:#6FA67E;
+  --gr-bg:#33291A; --gr-fg:#E3C48C; --gr-ln:#C9A55C;
+  --gp-bg:#35251A; --gp-fg:#EDB58C; --gp-ln:#D08B57;
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#17120F; --panel:#211A16; --surface-2:#2A211C; --ink:#F1EAE2; --muted:#B4A89C; --line:#3A302A;
+  --espresso:#0F0B09; --gold:#D3AD6E; --gold-soft:#3A2E1E; --on-espresso:#F6EFE4;
+  --good:#8FD9AE; --good-bg:#1B3627; --bad:#F08A80; --bad-bg:#3D1C1A;
+  --ga-bg:#2E261D; --ga-fg:#E3C99A; --ga-ln:#A8834A;
+  --gs-bg:#1E2A38; --gs-fg:#A9C6E6; --gs-ln:#5B86B5;
+  --go-bg:#28223A; --go-fg:#C6B6EC; --go-ln:#8A72BE;
+  --gu-bg:#1E2E23; --gu-fg:#A9D6B5; --gu-ln:#6FA67E;
+  --gr-bg:#33291A; --gr-fg:#E3C48C; --gr-ln:#C9A55C;
+  --gp-bg:#35251A; --gp-fg:#EDB58C; --gp-ln:#D08B57;
+  color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:14px;line-height:1.55}
+.wrap{max-width:1400px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.toc{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;gap:4px;align-items:center;padding:8px;margin:0 -8px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.toc-brand{flex:none;font:600 13px var(--f-display);color:var(--ink);padding:0 12px 0 4px;letter-spacing:.01em;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:60vw}
+.theme-sw{margin-left:auto;flex:none;display:inline-flex;gap:2px;padding:3px;border-radius:999px;border:1px solid var(--line);background:var(--panel)}
+.theme-sw button{font:500 12px var(--f-display);padding:5px 9px;border:0;border-radius:999px;background:transparent;color:var(--muted);cursor:pointer}
+.theme-sw button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.hero-top{padding-top:22px}
+.eyebrow{font:500 12px var(--f-display);color:var(--gold);letter-spacing:.08em;text-transform:uppercase}
+.hero-top h1{font:600 34px/1.15 var(--f-display);letter-spacing:-.01em;margin:6px 0 6px;text-wrap:balance}
+.hero-top p{margin:0;color:var(--muted);max-width:70ch;font-size:15px}
+.bench{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:18px 0 6px}
+.bench div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-width:0}
+.bench b{display:block;font:600 20px var(--f-display);font-variant-numeric:tabular-nums}
+.bench span{font-size:12px;color:var(--muted)}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:16px 0 10px}
+.ctl input{flex:1 1 220px;min-width:0;font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink)}
+.ctl input:focus-visible,.chip:focus-visible,th button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:inherit;font-size:13px;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--espresso);color:var(--on-espresso);border-color:var(--espresso)}
+:root[data-theme="dark"] .chip[aria-pressed="true"]{background:var(--gold);color:#17120F}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .chip[aria-pressed="true"]{background:var(--gold);color:#17120F}}
+.tabs{display:flex;gap:0;margin:16px 0 4px;border-bottom:2px solid var(--line);overflow-x:auto}
+.tab{font:600 14px var(--f-display);padding:9px 16px;border:0;background:none;color:var(--muted);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px;white-space:nowrap}
+.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--gold)}
+.tab:focus-visible,#types:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+#types{font:inherit;padding:8px 38px 8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--ink);appearance:none;-webkit-appearance:none;cursor:pointer}
+.selw{position:relative;display:inline-flex}
+.selw::after{content:"";position:absolute;right:16px;top:50%;width:7px;height:7px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.qw{position:relative;flex:0 1 440px;min-width:0;display:flex}
+.qw input{flex:1 1 auto}
+.sugg{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:20;background:var(--panel);border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.18);max-height:320px;overflow-y:auto;padding:4px}
+.sugg button{all:unset;box-sizing:border-box;display:flex;flex-direction:column;gap:1px;width:100%;padding:7px 12px;border-radius:7px;cursor:pointer;font-size:13.5px;color:var(--ink)}
+.sugg button small{color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sugg button:hover,.sugg button.on{background:var(--gold-soft)}
+.sugg mark{background:none;color:var(--gold);font-weight:700}
+.tick{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted);cursor:pointer;white-space:nowrap}
+.legend{font-size:12px;color:var(--muted);margin:0 0 8px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;vertical-align:-1px;margin:0 4px 0 10px}
+.tbox{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+table{border-collapse:separate;border-spacing:0;width:100%;font-variant-numeric:tabular-nums;font-size:13px}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);white-space:nowrap;text-align:right}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:var(--panel);z-index:1;width:190px;min-width:190px;max-width:190px;white-space:normal}
+thead th{position:sticky;top:0;background:var(--panel);z-index:2;font:600 12px var(--f-display);color:var(--muted)}
+thead th:first-child{z-index:3}
+thead tr.grp th{font:600 11px var(--f-display);letter-spacing:.08em;text-transform:uppercase;text-align:center;padding:7px 5px;border-top:3px solid transparent}
+thead tr.grp th.g-first{text-align:left}
+thead tr.grp th.g-first{overflow:hidden}
+thead tr.grp th.g-first span{position:absolute;top:50%;transform:translateY(-50%);left:10px;white-space:nowrap}
+th.g-area{background:var(--ga-bg)!important;color:var(--ga-fg)!important;border-top-color:var(--ga-ln)!important}
+th.g-shop{background:var(--gs-bg)!important;color:var(--gs-fg)!important;border-top-color:var(--gs-ln)!important}
+th.g-off{background:var(--go-bg)!important;color:var(--go-fg)!important;border-top-color:var(--go-ln)!important}
+th.g-sup{background:var(--gu-bg)!important;color:var(--gu-fg)!important;border-top-color:var(--gu-ln)!important}
+th.g-rat{background:var(--gr-bg)!important;color:var(--gr-fg)!important;border-top-color:var(--gr-ln)!important}
+th.g-spl{background:var(--gp-bg)!important;color:var(--gp-fg)!important;border-top-color:var(--gp-ln)!important}
+
+
+th button{all:unset;cursor:pointer}
+th button[data-dir]::after{content:attr(data-dir);color:var(--gold);margin-left:3px}
+td.t{color:var(--muted);text-align:left;font-size:12px;width:112px;min-width:112px;white-space:normal}
+tbody tr{cursor:pointer}
+tbody tr:hover td{background:var(--gold-soft)}
+tr.benchrow td{background:var(--surface-2);font-weight:700}
+tr.sub td:first-child{padding-left:24px}
+.nm{font-weight:600}.sb{display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:11.5px;color:var(--muted);font-weight:400;line-height:1.3}
+.up{color:var(--good)}.dn{color:var(--bad)}
+.g{background:var(--good-bg)!important;color:var(--good)}.r{background:var(--bad-bg)!important;color:var(--bad)}
+.y{font-weight:700}
+.dash{color:var(--muted)}
+.flag::after{content:"•";color:var(--gold);margin-left:3px}
+tr.det td{white-space:normal;text-align:left;background:var(--bg);cursor:default}
+tr.det:hover td{background:var(--bg)}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px 22px;padding:6px 2px;max-width:1100px}
+.notes h4{margin:0 0 2px;font:600 12px var(--f-display);color:var(--gold);letter-spacing:.06em;text-transform:uppercase}
+.notes p{margin:0;font-size:12.5px;white-space:pre-line}
+.empty{padding:28px;text-align:center;color:var(--muted)}
+footer{font-size:12.5px;color:var(--muted);margin:24px 0 40px;padding-top:18px;border-top:1px solid var(--line);max-width:110ch}
+footer p{margin:6px 0}
+@media (max-width:600px){.hero-top h1{font-size:26px}th:first-child,td:first-child{width:150px;min-width:150px}}
+</style>
+
+<div class="wrap">
+  <nav class="toc" aria-label="Page"><span class="toc-brand">__AGENT__</span><span class="theme-sw" role="group" aria-label="Colour theme"><button type="button" data-th="light">Light</button><button type="button" data-th="dark">Dark</button></span></nav>
+  <div class="hero-top"><div class="eyebrow">__AGENT__</div><h1>Commercial Area Comparison</h1><p>Shops and offices across 79 Dubai communities: price per sqft, rent, gross yield, and how many homes each commercial unit serves today and after the new supply lands.</p></div>
+</div>
+
+<main class="wrap">
+  <div class="bench" id="bench"></div>
+  <div class="tabs" id="views" role="tablist" aria-label="View"></div>
+  <div class="ctl">
+    <div class="qw"><input id="q" type="search" placeholder="Search an area, e.g. Arjan, JVC, Business Bay" aria-label="Search communities" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sugg"><div class="sugg" id="sugg" role="listbox" hidden></div></div>
+    <span class="selw"><select id="types" aria-label="Area type"></select></span>
+    <label class="tick"><input type="checkbox" id="hasdata"> Hide empty rows</label>
+  </div>
+  <p class="legend">Tap a row for its notes and method. <i style="background:var(--good-bg);border:1px solid var(--good)"></i>R/S, R/O and R/C at or above the Dubai row <i style="background:var(--bad-bg);border:1px solid var(--bad)"></i>below it · <span style="color:var(--gold)">•</span> = caution, tap the row to read it · “–” = no comparable data</p>
+  <div class="tbox"><table id="tb"><thead></thead><tbody></tbody></table></div>
+  <footer id="foot"></footer>
+</main>
+
+<script>
+const ROWS = __ROWS__;
+ROWS.forEach(r=>{const n=v=>typeof v==='number'?v:null; if(r.resTot===undefined){const S=n(r.resNow),U=n(r.resUp); r.resTot=(S==null&&U==null)?null:(S||0)+(U||0);} if(r.comTot===undefined){const T=n(r.comNow),V=n(r.comUp); r.comTot=(T==null&&V==null)?null:(T||0)+(V||0);}});
+const NOTES_ROW = ROWS.find(r=>r.name.startsWith('Notes'));
+const DATA = ROWS.filter(r=>r!==NOTES_ROW);
+const BENCH = DATA.find(r=>r.type==='Overall');
+const LABELS = {SPLIT:'Shops vs offices: caution',B:'Community',C:'Sub-communities',D:'Area type',E:'Supply timeline',F:'Data source',G:'Shops size band',H:'Shops price',I:'Shops price YoY',J:'Shops rent',K:'Shops rent YoY',L:'Shops yield',M:'Offices size band',N:'Offices price',O:'Offices price YoY',P:'Offices rent',Q:'Offices rent YoY',S:'Homes built',T:'Commercial built',U:'Homes coming',V:'Commercial coming'};
+
+const fmt = {
+  int: v => v==null ? '<span class="dash">–</span>' : Math.round(v).toLocaleString('en-US'),
+  dec: v => v==null ? '<span class="dash">–</span>' : v.toFixed(1),
+  pct: v => v==null ? '<span class="dash">–</span>' : (v*100).toFixed(1)+'%',
+  chg: v => v==null ? '<span class="dash">–</span>' : `<span class="${v>0?'up':v<0?'dn':''}">${v>0?'+':''}${(v*100).toFixed(0)}%</span>`,
+};
+// columns: key, label, group, fmt, note letter
+const COLS = [
+  {k:'type',l:'Area type',g:'area',f:v=>v||'',cls:'t'},
+  {k:'timeline',l:'New units due',g:'area',f:v=>v||'–',cls:'t'},
+  {k:'sband',l:'Size band (sqft)',g:'shop',f:v=>v||'–',cls:'t'},
+  {k:'spsf',l:'Price /sqft',g:'shop',f:fmt.int,n:'H'},
+  {k:'spsfy',l:'Price YoY',g:'shop',f:fmt.chg,n:'I'},
+  {k:'srent',l:'Rent /sqft/mo',g:'shop',f:fmt.dec,n:'J'},
+  {k:'srenty',l:'Rent YoY',g:'shop',f:fmt.chg,n:'K'},
+  {k:'syield',l:'Gross yield',g:'shop',f:v=>v==null?fmt.pct(v):`<span class="y">${fmt.pct(v)}</span>`},
+  {k:'oband',l:'Size band (sqft)',g:'off',f:v=>v||'–',cls:'t'},
+  {k:'opsf',l:'Price /sqft',g:'off',f:fmt.int,n:'N'},
+  {k:'opsfy',l:'Price YoY',g:'off',f:fmt.chg,n:'O'},
+  {k:'orent',l:'Rent /sqft/mo',g:'off',f:fmt.dec,n:'P'},
+  {k:'orenty',l:'Rent YoY',g:'off',f:fmt.chg,n:'Q'},
+  {k:'oyield',l:'Gross yield',g:'off',f:v=>v==null?fmt.pct(v):`<span class="y">${fmt.pct(v)}</span>`},
+  {k:'resNow',l:'Homes built',g:'sup',f:fmt.int,n:'S'},
+  {k:'comNow',l:'Commercial built',g:'sup',f:fmt.int,n:'T'},
+  {k:'resUp',l:'Homes coming',g:'sup',f:fmt.int,n:'U'},
+  {k:'comUp',l:'Commercial coming',g:'sup',f:fmt.int,n:'V'},
+  {k:'resTot',l:'Homes total',g:'sup',f:fmt.int},
+  {k:'comTot',l:'Commercial total',g:'sup',f:fmt.int},
+  {k:'offB',l:'Offices built',g:'spl',f:fmt.int},
+  {k:'offC',l:'Offices coming',g:'spl',f:fmt.int},
+  {k:'shpB',l:'Shops built',g:'spl',f:fmt.int},
+  {k:'shpC',l:'Shops coming',g:'spl',f:fmt.int},
+  {k:'rsNow',l:'R/S today',g:'rat',f:fmt.dec,rc:1},
+  {k:'rsAft',l:'R/S after',g:'rat',f:fmt.dec,rc:1},
+  {k:'roNow',l:'R/O today',g:'rat',f:fmt.dec,rc:1},
+  {k:'roAft',l:'R/O after',g:'rat',f:fmt.dec,rc:1},
+  {k:'rcNow',l:'R/C today',g:'rat',f:fmt.dec,rc:1},
+  {k:'rcTot',l:'R/C after',g:'rat',f:fmt.dec,rc:1},
+  {k:'rate',l:'R/C change',g:'rat',f:fmt.chg},
+];
+const GROUPS = {area:['Area','g-area'],shop:['Shops','g-shop'],off:['Offices','g-off'],sup:['Supply: homes vs commercial units','g-sup'],spl:['Shops vs offices (supply split)','g-spl'],rat:['Homes per shop · per office · per commercial unit','g-rat']};
+const VIEWS = [['sum','Summary',null,['type','syield','oyield','rsNow','rsAft','roNow','roAft','rcNow','rcTot','rate']],['px','Prices & yields',['area','shop','off']],['sup','Supply',['area','sup','spl','rat']],['all','All columns',['area','shop','off','sup','spl','rat']]];
+const TYPES = ['All','Prime','Established','Establishing','Emerging','Industrial','GCC/Non-Freehold'];
+
+let st = {q:'',type:'All',view:'sum',sort:null,dir:-1,has:false,open:null};
+try{ const s=JSON.parse(localStorage.getItem('ccf-ui2')||'{}'); Object.assign(st,{view:s.view||'sum',type:s.type||'All'}); }catch(e){}
+function centerArea(){const a=document.querySelector('th.g-first'); if(!a) return; const b=a.nextElementSibling, l=a.firstElementChild; const w=a.offsetWidth+(b&&b.classList.contains('g-area')?b.offsetWidth:0); l.style.left=Math.max(10,Math.min(w/2,a.offsetWidth)/2-l.offsetWidth/2)+'px';}
+addEventListener('resize',centerArea);
+const save=()=>{try{localStorage.setItem('ccf-ui2',JSON.stringify({view:st.view,type:st.type}))}catch(e){}};
+
+function chips(el, items, key){
+  el.innerHTML = items.map(([v,l])=>`<button type="button" class="chip" data-v="${v}" aria-pressed="${st[key]===v}">${l}</button>`).join('');
+  el.onclick = e=>{const b=e.target.closest('button'); if(!b) return; st[key]=b.dataset.v; save(); chips(el,items,key); render();};
+}
+const selT=document.getElementById('types'); selT.innerHTML=TYPES.map(t=>`<option value="${t}"${st.type===t?' selected':''}>${t==='All'?'All area types':t}</option>`).join(''); selT.onchange=()=>{st.type=selT.value; save(); render();};
+if(!VIEWS.some(v=>v[0]===st.view)) st.view='sum';
+const tabsEl=document.getElementById('views');
+function drawTabs(){ tabsEl.innerHTML=VIEWS.map(v=>`<button type="button" role="tab" class="tab" data-v="${v[0]}" aria-selected="${st.view===v[0]}">${v[1]}</button>`).join(''); }
+drawTabs(); tabsEl.onclick=e=>{const b=e.target.closest('button'); if(!b) return; st.view=b.dataset.v; save(); drawTabs(); render();};
+{
+const qi=document.getElementById('q'), sg=document.getElementById('sugg');
+const IDX=[]; DATA.forEach(r=>{ if(r.type==='Overall') return; IDX.push({t:r.name,name:r.name,via:''}); aliases(r).filter(a=>a.toLowerCase()!==r.name.toLowerCase()).forEach(a=>IDX.push({t:a,name:r.name,via:a})); });
+let hits=[], hi=-1;
+const hl=(t,q)=>{const lt=t.toLowerCase(); let i=lt.startsWith(q)?0:-1; if(i<0){const m=lt.match(/^(al|the)\s+/); if(m&&lt.slice(m[0].length).startsWith(q)) i=m[0].length;} return i<0?esc(t):esc(t.slice(0,i))+'<mark>'+esc(t.slice(i,i+q.length))+'</mark>'+esc(t.slice(i+q.length));};
+const close=()=>{sg.hidden=true; qi.setAttribute('aria-expanded','false'); hi=-1;};
+const pick=h=>{qi.value=h.name; st.q=h.name.toLowerCase(); close(); render();};
+const draw=()=>{ sg.innerHTML=hits.map((h,i)=>`<button type="button" role="option" class="${i===hi?'on':''}" data-i="${i}"><span>${hl(h.via||h.name,st.q)}</span>${h.via?`<small>in ${esc(h.name)}</small>`:''}</button>`).join(''); sg.hidden=!hits.length; qi.setAttribute('aria-expanded',String(!!hits.length)); };
+qi.oninput=e=>{ st.q=e.target.value.trim().toLowerCase(); render(); hi=-1;
+  if(!st.q){hits=[]; close(); return;}
+  const seen=new Set(); hits=[];
+  IDX.forEach(h=>{const k=(h.name+'|'+h.t).toLowerCase(); if(seen.has(k)||!startsQ(h.t,st.q)) return; seen.add(k); hits.push(h);});
+  hits.sort((a,b)=>a.t.localeCompare(b.t)); hits=hits.slice(0,8); draw(); };
+qi.onkeydown=e=>{ if(sg.hidden) return;
+  if(e.key==='ArrowDown'){e.preventDefault(); hi=(hi+1)%hits.length; draw();}
+  else if(e.key==='ArrowUp'){e.preventDefault(); hi=(hi-1+hits.length)%hits.length; draw();}
+  else if(e.key==='Enter'){ if(hits.length){e.preventDefault(); pick(hits[hi<0?0:hi]);} }
+  else if(e.key==='Escape'){close();} };
+sg.onmousedown=e=>{const b=e.target.closest('button'); if(!b) return; e.preventDefault(); pick(hits[+b.dataset.i]);};
+qi.onblur=()=>setTimeout(close,100);
+qi.onfocus=()=>{ if(hits.length&&qi.value) draw(); };
+}
+const hb=document.getElementById('hasdata'); hb.onchange=()=>{st.has=hb.checked; render();};
+
+const b=BENCH;
+document.getElementById('bench').innerHTML = [
+  [fmt.int(b.spsf),'Shops · typical price /sqft'],[fmt.pct(b.spsf&&b.srent?b.srent*12/b.spsf:null),'Shops · typical gross yield'],
+  [fmt.int(b.opsf),'Offices · typical price /sqft'],[fmt.pct(b.opsf&&b.orent?b.orent*12/b.opsf:null),'Offices · typical gross yield'],
+  [fmt.dec(b.rcNow),'Homes per commercial unit today'],[fmt.dec(b.rcTot),'…after new supply lands'],
+].map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join('');
+
+function startsQ(t,q){t=t.toLowerCase(); return t.startsWith(q)||t.replace(/^(al|the)\s+/,'').startsWith(q);}
+function aliases(r){return String(r.sub||'').split(/;/).map(x=>x.replace(/\(.*?\)/g,'').trim()).filter(x=>x.length>1);}
+function esc(s){return String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+
+function render(){
+  const V = VIEWS.find(v=>v[0]===st.view)||VIEWS[0];
+  const cols = V[3] ? V[3].map(k=>COLS.find(c=>c.k===k)) : COLS.filter(c=>V[2].includes(c.g));
+  const thead = document.querySelector('#tb thead');
+  let g1 = '<tr class="grp"><th class="g-area g-first">&nbsp;<span>Area</span></th>', last=null, span=0;
+  const spans=[]; cols.forEach(c=>{ if(c.g!==last){ if(last) spans.push([last,span]); last=c.g; span=1;} else span++; }); spans.push([last,span]);
+  g1 += spans.map(([g,n],i)=>`<th colspan="${n}" class="${GROUPS[g][1]}">${i===0&&g==='area'?'':GROUPS[g][0]}</th>`).join('') + '</tr>';
+  const arrow=k=> st.sort===k ? ` data-dir="${st.dir<0?'▼':'▲'}"` : '';
+  const g2 = `<tr><th><button data-k="name"${arrow('name')}>Community</button></th>` + cols.map(c=>`<th><button data-k="${c.k}"${arrow(c.k)}>${c.l}</button></th>`).join('') + '</tr>';
+  thead.innerHTML = g1+g2;
+  centerArea();
+  thead.onclick = e=>{const bt=e.target.closest('button'); if(!bt) return; const k=bt.dataset.k; if(st.sort===k) st.dir*=-1; else {st.sort=k; st.dir=(k==='name'||k==='type'||k==='timeline')?1:-1;} render();};
+
+  let rows = DATA.filter(r=>r!==BENCH);
+  if(st.type!=='All') rows = rows.filter(r=>r.type===st.type);
+  if(st.q) rows = rows.filter(r=>[r.name].concat(aliases(r)).some(t=>startsQ(t,st.q)));
+  if(st.has){ const ks=cols.filter(c=>c.g!=='area').map(c=>c.k); rows=rows.filter(r=>ks.some(k=>r[k]!=null)); }
+  if(st.sort){ const k=st.sort; rows=[...rows].sort((a,b)=>{const x=a[k],y=b[k]; if(x==null&&y==null) return 0; if(x==null) return 1; if(y==null) return -1; return (typeof x==='string'? x.localeCompare(y) : x-y)*st.dir;}); }
+  const show = [BENCH, ...rows];
+  const tb = document.querySelector('#tb tbody');
+  if(!rows.length){ tb.innerHTML = rowHtml(BENCH,cols) + `<tr><td colspan="${cols.length+1}" class="empty">No community matches “${esc(st.q)}”. Try the area’s common name (Arjan, JVC) or its DLD name (Al Barsha South Third).</td></tr>`; return; }
+  tb.innerHTML = show.map(r=>rowHtml(r,cols) + (st.open===r.name ? detHtml(r,cols.length+1) : '')).join('');
+  tb.onclick = e=>{const tr=e.target.closest('tr[data-n]'); if(!tr) return; st.open = st.open===tr.dataset.n ? null : tr.dataset.n; render();};
+}
+function rowHtml(r,cols){
+  const cls = [r===BENCH?'benchrow':'', r.name.startsWith('DLRC')?'sub':''].join(' ');
+  const tds = cols.map(c=>{
+    let k=c.cls||''; const v=r[c.k];
+    if(c.rc && v!=null && r!==BENCH){ const bv=BENCH[c.k]; k+= v>=bv?' g':' r'; }
+    if(c.n && r.notes[c.n]) k+=' flag';
+    return `<td class="${k}">${c.f(v)}</td>`;
+  }).join('');
+  const hasN = Object.keys(r.notes).filter(k=>k!=='E').length;
+  return `<tr class="${cls}" data-n="${esc(r.name)}" tabindex="0" aria-expanded="${st.open===r.name}"><td><span class="nm${hasN?' flag':''}">${esc(r.name)}</span><span class="sb">${esc(r.sub||'')}</span></td>${tds}</tr>`;
+}
+function detHtml(r,n){
+  const parts = [...(r.sub?[['Includes',r.sub]]:[]),['Data source',r.src]];
+  for(const [k,v] of Object.entries(r.notes)) parts.push([LABELS[k]||k, v]);
+  return `<tr class="det"><td colspan="${n}"><div class="notes">${parts.map(([h,p])=>`<div><h4>${esc(h)}</h4><p>${esc(p)}</p></div>`).join('')}</div></td></tr>`;
+}
+document.addEventListener('keydown',e=>{ if(e.key==='Enter' && e.target.matches('tr[data-n]')) e.target.click(); });
+
+document.getElementById('foot').innerHTML = `
+<p><b>Method.</b> ${esc(NOTES_ROW.sub)}</p>
+<p><b>Yield</b> = rent per sqft per month × 12 ÷ price per sqft (gross, before service charge). <b>R/C</b> = homes ÷ commercial units (shops + offices together), so a higher number means more households per shop or office. DXB Interact does not split commercial supply into shops and offices.</p>
+<p><b>Shops vs offices.</b> DXB Interact project lists read on __SUPPLY_DATE__, project by project. Each building's commercial units were labelled using Bayut DLD sales from the last 3 years for that building (offices vs shops). Units inside residential buildings count as shops unless that building sold offices; towers with no homes count as offices, with their sold shops kept as shops; hotel units are left out; under-construction projects due 2016 or earlier are treated as cancelled. Bayut lists at most 500 sales per search, so for the busiest office markets only the newest 500 were read. <b>R/S</b> = homes per shop, <b>R/O</b> = homes per office (higher = more homes for each unit). Areas with fewer than 20 shops (or offices) show "–": too few units for a meaningful ratio. Tap a row for area cautions.</p>
+<p><b>Sources:</b> prices and rents from Bayut DLD transactions (__PRICE_DATE__); supply (homes and commercial units) read from DXB Interact on __SUPPLY_DATE__, with under-construction projects due 2016 or earlier treated as cancelled. The Dubai row is the typical community in this list (medians across the rows), not one Dubai-wide pull.</p>
+<p>The Ultimate Real Estate Calculator · Commercial Area Comparison Report v1.0 © 2026 Abdulla Alzarooni.</p>`;
+render();
+{const btns=document.querySelectorAll(".theme-sw button"),set=t=>{if(t)document.documentElement.setAttribute("data-theme",t);else document.documentElement.removeAttribute("data-theme");btns.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.th===t)));try{t?localStorage.setItem("cc-theme",t):localStorage.removeItem("cc-theme")}catch(e){}};
+let t0=null;try{t0=localStorage.getItem("cc-theme")}catch(e){}set(t0);btns.forEach(b=>b.addEventListener("click",()=>set(document.documentElement.getAttribute("data-theme")===b.dataset.th?null:b.dataset.th)))}
+</script>
