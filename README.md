@@ -30,24 +30,24 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="skills/offplan-report/README.md"><img src="docs/images/site/offplan.jpg" alt="Off-plan Report"></a>
+<a href="skills/offplan-report/README.md"><img src="docs/images/site/card-offplan.jpg" alt="Off-plan Report"></a>
 <h3><a href="skills/offplan-report/README.md">Off-plan Report</a> <sub>v1.7.0</sub></h3>
 Sales offer, brochure or a Reelly / GenieMap link → profit at handover, yield, what-ifs, supply &amp; demand, payment plan, view map, area map, mortgage with developer × bank deals, distressed deal test.
 </td>
 <td width="50%" valign="top">
-<a href="skills/posthandover-report/README.md"><img src="docs/images/site/post-handover.jpg" alt="Post-Handover Report"></a>
+<a href="skills/posthandover-report/README.md"><img src="docs/images/site/card-post-handover.jpg" alt="Post-Handover Report"></a>
 <h3><a href="skills/posthandover-report/README.md">Post-Handover Report</a> <sub>v1.5.0</sub></h3>
 Post-handover plans (60/40, 50/50…) → does the rent cover the instalments after handover, monthly top-up, yield on your cash, empty-months slider, distressed deal test.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="skills/ready-report/README.md"><img src="docs/images/site/ready.jpg" alt="Ready Property Report"></a>
+<a href="skills/ready-report/README.md"><img src="docs/images/site/card-ready.jpg" alt="Ready Property Report"></a>
 <h3><a href="skills/ready-report/README.md">Ready Property Report</a> <sub>v1.5.0</sub></h3>
 A Bayut / Property Finder listing → price vs recent sales, rent and yield, cash or mortgage (fixed rate then EIBOR), sale after 1–10 years, equity release. Also <b>Emirates Auction lots and private villas</b>, and Abu Dhabi.
 </td>
 <td width="50%" valign="top">
-<a href="skills/airbnb-report/README.md"><img src="docs/images/site/airbnb-hero.jpg" alt="Airbnb Report"></a>
+<a href="skills/airbnb-report/README.md"><img src="docs/images/site/card-airbnb.jpg" alt="Airbnb Report"></a>
 <h3><a href="skills/airbnb-report/README.md">Airbnb Report</a> <sub>v1.0.0</sub></h3>
 Dubai or Abu Dhabi apartment as a holiday home → 52 weeks of real Airbnb rates, measured occupancy, every real cost, 4 cases from today's market to a fact-based upside, Airbnb vs long term.
 </td>
@@ -57,19 +57,19 @@ Dubai or Abu Dhabi apartment as a holiday home → 52 weeks of real Airbnb rates
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="skills/unit-comparison-report/README.md"><img src="docs/images/site/apartment-comparison.jpg" alt="Unit Comparison Report"></a>
+<a href="skills/unit-comparison-report/README.md"><img src="docs/images/site/card-unit-comparison.jpg" alt="Unit Comparison Report"></a>
 <h3><a href="skills/unit-comparison-report/README.md">Unit Comparison Report</a> <sub>v1.1.0</sub></h3>
 2–4 projects side by side, any unit type (studio to 6 bedroom, shops, offices) → developer, handover, down payment, residential and commercial service charge, then unit type by unit type: down payment with fees, price per sqft vs the area and net yield at handover.
 </td>
 <td width="50%" valign="top">
-<a href="skills/villa-comparison-report/README.md"><img src="docs/images/site/villa-comparison.jpg" alt="Villa Comparison Report"></a>
+<a href="skills/villa-comparison-report/README.md"><img src="docs/images/site/card-villa-comparison.jpg" alt="Villa Comparison Report"></a>
 <h3><a href="skills/villa-comparison-report/README.md">Villa Comparison Report</a> <sub>v1.0.0</sub></h3>
 2–4 villas or townhouses side by side → net built-up area, price + fees, price per sqft of BUA and plot, cash until handover, years to completion, the best value in every row.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="skills/commercial-area-comparison-report/README.md"><img src="docs/images/site/commercial-area.jpg" alt="Commercial Area Comparison Report"></a>
+<a href="skills/commercial-area-comparison-report/README.md"><img src="docs/images/site/card-commercial-area.jpg" alt="Commercial Area Comparison Report"></a>
 <h3><a href="skills/commercial-area-comparison-report/README.md">Commercial Area Comparison Report</a> <sub>v1.0.0</sub></h3>
 Which Dubai community for a shop or an office → median price and rent per sqft, gross yield, yearly change, homes per shop / office (R/S, R/O, R/C) today and after the new supply, supply timeline, all against a Dubai row. Refreshes itself every 6 months.
 </td>
