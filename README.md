@@ -47,7 +47,7 @@ Post-handover plans (60/40, 50/50…) → does the rent cover the instalments af
 A Bayut / Property Finder listing → price vs recent sales, rent and yield, cash or mortgage (fixed rate then EIBOR), sale after 1–10 years, equity release. Also <b>Emirates Auction lots and private villas</b>, and Abu Dhabi.
 </td>
 <td width="50%" valign="top">
-<a href="skills/airbnb-report/README.md"><img src="docs/images/site/airbnb-top.jpg" alt="Airbnb Report"></a>
+<a href="skills/airbnb-report/README.md"><img src="docs/images/site/airbnb-hero.jpg" alt="Airbnb Report"></a>
 <h3><a href="skills/airbnb-report/README.md">Airbnb Report</a> <sub>v1.0.0</sub></h3>
 Dubai or Abu Dhabi apartment as a holiday home → 52 weeks of real Airbnb rates, measured occupancy, every real cost, 4 cases from today's market to a fact-based upside, Airbnb vs long term.
 </td>

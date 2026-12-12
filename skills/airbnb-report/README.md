@@ -7,7 +7,7 @@ What would this apartment really make on Airbnb? A client-ready report and PDF f
 management, maintenance, tourism fee, service charge, furniture), 4 cases from today's market to a fact-based
 upside, Airbnb vs long-term rent, mortgage and equity release.
 
-<img src="../../docs/images/site/airbnb-top.jpg" alt="Airbnb report: verdict">
+<img src="../../docs/images/site/airbnb-hero.jpg" alt="Airbnb report: verdict">
 
 <img src="../../docs/images/site/airbnb-rates.jpg" alt="Airbnb report: 52 weeks of nightly rates">
 

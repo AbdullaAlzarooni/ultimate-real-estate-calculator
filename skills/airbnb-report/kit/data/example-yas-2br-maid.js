@@ -1,12 +1,12 @@
 /* EXAMPLE · Airbnb report data: an off-plan 2 bedrooms + maid on Yas Island, Abu Dhabi (from a public developer price list).
    Rates: Airbnb search read 22 Nov 2026 (52 weeks). Replace every value for your own property (references/data-schema.md). */
 const D={
- title:"Example Residences, Yas Island · 2BR + Maid · Airbnb",
- project:"Example Residences, Yas Island",developer:"Example developer",unit:"2 Bedrooms + Maid",
+ title:"The Canopies at Yas Point · 2BR + Maid · Airbnb",
+ project:"The Canopies at Yas Point",developer:"Aldar",unit:"2 Bedrooms + Maid",
  area:"Yas Point, Yas Island, Abu Dhabi",emirate:"Abu Dhabi",
  date:"22 Nov 2026",eventNames:"Formula One, New Year",ratesDate:"22 Nov 2026",pdf:"Example-Yas-2BR-Maid-Airbnb.pdf",
- heroCredit:"",
- heroImgs:[],
+ heroCredit:"Renders: Aldar",
+ heroImgs:[["canopies-img/canopies-2.webp","The Canopies: park, pools and residences"],["canopies-img/canopies-1.webp","Resort-style pool"],["canopies-img/canopies-3.webp","Residents' multi-purpose lounge"],["canopies-img/canopies-4.webp","Gym"]],
  price:3900000,size:1463.89,beds:2,sleeps:8,detClass:"Standard",scPsf:23.5,
  handover:"Q1 2031",yrsToHO:4.3,defMode:"offplan",
  plan:[{l:"Down payment",d:"On booking",p:.05,when:"before"},{l:"Instalment 1",d:"May 2027",p:.10,when:"before"},{l:"Instalment 2",d:"Jan 2028",p:.10,when:"before"},{l:"Instalment 3",d:"Sep 2028",p:.10,when:"before"},{l:"Instalment 4",d:"May 2029",p:.10,when:"before"},{l:"Instalment 5",d:"Jan 2030",p:.10,when:"before"},{l:"On handover",d:"Q1 2031",p:.45,ho:true}],
@@ -26,7 +26,7 @@ const D={
   "Nightly rates: airbnb.ae search, Yas Island, entire place, 7 nights, 8 guests, every result page for each of the 52 weeks (30 Nov 2026 – 28 Nov 2027), apartments only; top 75% of each week. Read 22 Nov 2026.",
   "16-week check: the same weeks and weights as your Airbnb Evaluation Form (Market Data tab), re-read 22 Nov 2026.",
   "Occupancy: Airbnb host page (airbnb.ae/host/homes), Yas Island 2-bedroom, 19 nights a month, read 20 Nov 2026.",
-  "Price, size, payment plan: the developer / Example Residences, Yas Island price list (2-bed + maid 136 sqm, from AED 3.9M; 55% during construction, 45% on handover Q1 2031).",
+  "Price, size, payment plan: the developer / The Canopies at Yas Point price list (2-bed + maid 136 sqm, from AED 3.9M; 55% during construction, 45% on handover Q1 2031).",
   "<a href=\"https://www.airbnb.ae/help/article/1857\" target=\"_blank\" rel=\"noopener\">Airbnb service fees (Help Center)</a> · <a href=\"https://dct.gov.ae/DataFolder/Circulars/Circular%203_%202025_Update%20Circular%20No.%207_2022%20Applying%20Tourism%20Fee%20to%20holiday%20homes%20in%20the%20Emirate%20of%20Abu%20Dhabi.pdf\" target=\"_blank\" rel=\"noopener\">DCT circular 3/2025: tourism fee 6%</a>",
   "Disney evidence: <a href=\"https://www.chinadaily.com.cn/a/201609/02/WS5a2b8051a310eefe3e9a0a50.html\" target=\"_blank\" rel=\"noopener\">China Daily</a> · <a href=\"https://www.scmp.com/news/china/economy/article/1976089/shanghai-disneyland-gives-boost-nearby-homeowners-propery-prices\" target=\"_blank\" rel=\"noopener\">SCMP</a> · <a href=\"https://www.khaleejtimes.com/uae/disneyland-abu-dhabi-higher-rents-property\" target=\"_blank\" rel=\"noopener\">Khaleej Times</a> · <a href=\"https://www.thenationalnews.com/lifestyle/things-to-do/2026/01/26/disneyland-abu-dhabi-need-to-know-location-opening-date-yas-island\" target=\"_blank\" rel=\"noopener\">The National</a>",
   "Mortgage limits: UAE Central Bank rules (National 85%, Resident 80%, Non-resident 50% on a 1st home under AED 5M). EIBOR: CBUAE, 20 Nov 2026."
