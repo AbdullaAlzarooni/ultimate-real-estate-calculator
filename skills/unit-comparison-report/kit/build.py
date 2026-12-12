@@ -1,4 +1,4 @@
-"""Apartment Comparison Report · The Ultimate Real Estate Calculator · (c) 2026 Abdulla Alzarooni
+"""Unit Comparison Report · The Ultimate Real Estate Calculator · (c) 2026 Abdulla Alzarooni
 usage: python3 build.py data/<name>.js   ->  <name>.html  (publish it with brand/ files and the PDF)"""
 import sys, pathlib, re
 p = pathlib.Path(__file__).parent; data = pathlib.Path(sys.argv[1])

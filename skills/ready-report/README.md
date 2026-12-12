@@ -1,6 +1,6 @@
 # Ready Property Report
 
-[![Latest: v1.4.0](https://img.shields.io/badge/latest-v1.4.0-2ea44f)](CHANGELOG.md)
+[![Latest: v1.5.0](https://img.shields.io/badge/latest-v1.5.0-2ea44f)](CHANGELOG.md)
 
 Part of **[The Ultimate Real Estate Calculator](../../README.md)**.
 

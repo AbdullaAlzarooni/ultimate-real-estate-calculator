@@ -1,5 +1,5 @@
 <!--
-  The Ultimate Real Estate Calculator — Apartment Comparison Report v1.0.0
+  The Ultimate Real Estate Calculator — Unit Comparison Report v1.1.0
   © 2026 Abdulla Alzarooni (Real Estate with Abdulla Alzarooni). All rights reserved.
 -->
 <title>@@TITLE@@</title>
@@ -180,7 +180,7 @@ footer .credit{font-size:11.5px;opacity:.75}
 
   <header id="verdict">
     <div class="hero-top">
-      <div class="eyebrow" id="eyebrow">Apartment comparison</div>
+      <div class="eyebrow" id="eyebrow">Unit comparison</div>
       <h1 id="h-title"></h1>
       <div class="metaline" id="h-meta"></div>
       <button class="pdfbtn" id="dl" type="button">Download PDF</button><span id="dl-msg" aria-live="polite"></span>
@@ -199,7 +199,7 @@ footer .credit{font-size:11.5px;opacity:.75}
 
   <section id="units">
     <h2><span class="n">2</span>Unit by unit <small>التحليل بالأرقام</small></h2>
-    <p class="lede">Each unit type against the others and against the area's average for the same type (last 3 months). "vs area" is positive when the unit costs less per sqft than the area. Net yield = the area's rent for that type, grown at the area's rent growth until handover, minus the service charge, on the price plus fees.</p>
+    <p class="lede">Each unit type against the others and against the area's average for the same type (last 3 months). "vs area" is positive when the unit costs less per sqft than the area. Homes are compared with the area's home deals, shops and offices with the area's shop and office deals. Net yield = the area's rent for that type, grown at the area's rent growth until handover, minus the service charge (the residential rate for homes, the shops &amp; offices rate for commercial units), on the price plus fees.</p>
     <div class="legend"><span><i style="background:var(--accent);border-radius:50%;width:8px;height:8px;vertical-align:1px"></i>Best in the row</span><span>Biggest size · lowest price, down payment and price per sqft · most below the area · highest net yield</span></div>
     <div id="types" style="display:flex;flex-direction:column;gap:22px"></div>
   </section>
@@ -225,7 +225,7 @@ footer .credit{font-size:11.5px;opacity:.75}
     <div class="card how">
       <p><b>Down payment with fees</b> = price × down payment % + 4% DLD + the Oqood (initial contract) fee.</p>
       <p><b>Price per sqft</b> = price ÷ size. <b>vs area</b> = (area price per sqft − unit price per sqft) ÷ unit price per sqft: positive = cheaper than the area.</p>
-      <p><b>Net yield</b> = (area rent × (1 + area rent growth)<sup>years until completion</sup> − size × service charge × 1.05 VAT) ÷ (price × 1.04 + Oqood fee).</p>
+      <p><b>Net yield</b> = (area rent × (1 + area rent growth)<sup>years until completion</sup> − size × service charge × 1.05 VAT; residential rate for homes, shops &amp; offices rate for shops and offices) ÷ (price × 1.04 + Oqood fee).</p>
       <p><b>Years until completion</b> = handover quarter minus the report date's quarter.</p>
       <p><b>Area averages</b>: the area's transactions for the same unit type, last 3 months (price, price per sqft, rent and rent growth).</p>
       <p><b>Gold dot</b> = best in the row (nothing is marked when all projects are equal). Facts, not advice.</p>
@@ -248,10 +248,12 @@ const P=D.projects, nm=i=>P[i].name;
 const RD=new Date(D.asOf||Date.now()), RQ={y:RD.getFullYear(),q:Math.floor(RD.getMonth()/3)+1};
 const yrsOf=p=>{if(p.years!=null)return p.years;const m=String(p.handover||"").match(/Q\s*([1-4])\D*(\d{4})/i);return m?Math.max(0,(+m[2]-RQ.y)+(+m[1]-RQ.q)/4):0};
 P.forEach(p=>{p._y=yrsOf(p)});
-/* per type, per project calc */
+/* per type, per project calc · kind: res (default) | shop | office */
+const COM=t=>t.kind==='shop'||t.kind==='office', HASCOM=D.types.some(COM);
 const T=D.types.map(t=>{const A=t.area;const rows=P.map((p,i)=>{const u=t.units[i];if(!u||typeof u==="string")return {na:u||"N/A"};
   const dpf=u.price*p.dp/100+u.price*0.04+p.oqood, psf=u.price/u.size, vs=(A.psf-psf)/psf,
-  y=(A.rent*Math.pow(1+A.growth/100,p._y)-u.size*p.sc*1.05)/(u.price*1.04+p.oqood);
+  sc=COM(t)?(p.scCom??p.sc):p.sc,
+  y=(A.rent*Math.pow(1+A.growth/100,p._y)-u.size*sc*1.05)/(u.price*1.04+p.oqood);
   return {status:u.status,size:u.size,price:u.price,dpf,psf,vs,y}});return {t,A,rows}});
 const best=(vals,dir)=>{const ok=vals.filter(v=>v!=null&&isFinite(v));if(ok.length<2)return null;const b=dir==="min"?Math.min(...ok):Math.max(...ok);return ok.every(v=>v===b)?null:b};
 /* header */
@@ -284,7 +286,8 @@ const PR=[
  ["Handover","تاريخ التسليم",p=>esc(p.handover||"—")],
  ["Years until completion","السنوات حتى الاكتمال",p=>p._y.toFixed(2),"min","_y"],
  ["Escrow project no.","رقم المشروع (حساب الضمان)",p=>esc(p.escrow??"—")],
- ["Service charge (AED/sqft)","رسوم الخدمات المتوقعة",p=>p.sc,"min","sc"],
+ [HASCOM?"Service charge – residential (AED/sqft)":"Service charge (AED/sqft)",HASCOM?"رسوم الخدمات للوحدات السكنية":"رسوم الخدمات المتوقعة",p=>p.sc,"min","sc"],
+ ...(HASCOM?[["Service charge – shops &amp; offices (AED/sqft)","رسوم الخدمات للمحلات والمكاتب",p=>p.scCom??p.sc,"min","scCom"]]:[]),
  ["Down payment","الدفعة المقدمة",p=>p.dp+"% + 4% DLD","min","dp"],
  ["Oqood fee","رسوم عقودي",p=>aed(p.oqood),"min","oqood"]];
 let h=head("Project details","تفاصيل المشروع");
@@ -294,10 +297,11 @@ $("#ptab").innerHTML=h+"</tbody></table></div>";
 /* unit types */
 const UR=[["Status","الحالة","status",null,v=>esc(v),"txt"],["Size (sqft)","المساحة (قدم مربع)","size","max",f0],["Price","السعر","price","min",aed],["Down payment with fees","الدفعة المقدمة مع الرسوم","dpf","min",aed],["Price per sqft","السعر لكل قدم مربع","psf","min",aed],["vs area (per sqft)","مقارنة بالمنطقة","vs","max",v=>v>=0?`${pc(v)} below`:`${pc(-v)} above`],["Net yield","العائد السنوي الصافي","y","max",v=>pc(v,2)]];
 $("#types").innerHTML=T.map(x=>{const A=x.A;const areaCol=[`${f0(A.tx)} deals`,f0(A.price/A.psf),aed(A.price),"—",aed(A.psf),"—",`rent ${aed(A.rent)} · +${A.growth}%/yr`];
-  let s=`<div class="tsec"><h3>${esc(x.t.t)} <small>${esc(x.t.ar||"")}</small></h3>`+head("Unit","البند",`<th class="area">${esc(D.area)} average<small>last 3 months</small></th>`);
+  let s=`<div class="tsec"><h3>${esc(x.t.t)} <small>${esc(x.t.ar||"")}</small></h3>`+head("Unit","البند",`<th class="area">${esc(D.area)} average<small>${COM(x.t)?(x.t.kind==="shop"?"shop deals":"office deals")+", ":""}last 3 months</small></th>`);
   UR.forEach(([en,ar,k,dir,fmt,cls],j)=>{const bv=dir?best(x.rows.map(r=>r.na?null:r[k]),dir):null;
     s+=`<tr class="${["psf","vs","y"].includes(k)?"calc":""}${k==="y"?" key":""}"><td class="lab">${en}</td>${x.rows.map(r=>r.na?`<td class="na">${esc(r.na)}</td>`:`<td class="${cls||""}${k==="vs"?(r.vs>=0?" pos":" neg"):""}${bv!=null&&r[k]===bv?" best":""}">${fmt(r[k])}</td>`).join("")}<td class="area">${areaCol[j]}</td><td class="arl">${ar}</td></tr>`});
-  return s+"</tbody></table></div></div>"}).join("");
+  const su=x.t.supply;if(su)s+=`</tbody></table></div><p class="small" style="margin:8px 2px 0">${esc(su.label||(x.t.kind==="shop"?"Homes per shop":"Homes per office"))} in ${esc(D.area)}: <b>${su.now??"–"}</b> today → <b>${su.after??"–"}</b> after the new supply${su.dubaiNow!=null?` (Dubai: ${su.dubaiNow} → ${su.dubaiAfter??"–"})`:""}. Higher = more homes for each ${x.t.kind==="shop"?"shop":"office"}.${su.source?` Source: ${esc(su.source)}.`:""}</p></div>`;
+  return s+(su?"":"</tbody></table></div></div>")}).join("");
 /* analysis */
 const out=[];
 T.forEach(x=>{const ok=x.rows.map((r,i)=>({...r,i})).filter(r=>!r.na);if(!ok.length)return;
@@ -310,7 +314,7 @@ $("#bl").innerHTML=`<span class="bl-tag">Bottom line</span>${D.bottomLine||`${es
 /* project cards */
 $("#vcards").innerHTML=P.map((p,i)=>`<div class="vcard"><div class="t">${esc(p.name)}</div><div class="sub">${esc(p.dev||"")}${p.mapUrl?` · <a href="${p.mapUrl}" target="_blank" rel="noopener">${esc(p.loc||"Map")}</a>`:""}</div>
 <div class="qbar">Quality <i><b style="width:${(p.quality||0)*10}%"></b></i> ${p.quality??"—"}/10</div>
-<dl><dt>Handover</dt><dd>${esc(p.handover||"—")}</dd><dt>Down payment</dt><dd>${p.dp}% + 4%</dd><dt>Service charge</dt><dd>${p.sc} AED/sqft</dd><dt>Amenities</dt><dd>${p.amenities??"—"}</dd></dl>
+<dl><dt>Handover</dt><dd>${esc(p.handover||"—")}</dd><dt>Down payment</dt><dd>${p.dp}% + 4%</dd><dt>Service charge${HASCOM?" (homes)":""}</dt><dd>${p.sc} AED/sqft</dd>${HASCOM?`<dt>Service charge (shops &amp; offices)</dt><dd>${p.scCom??p.sc} AED/sqft</dd>`:""}<dt>Amenities</dt><dd>${p.amenities??"—"}</dd></dl>
 ${p.advantages&&p.advantages.length?`<h4>Location</h4><ul>${p.advantages.map(a=>`<li>${esc(a)}</li>`).join("")}</ul>`:""}${p.design&&p.design.length?`<h4>Design</h4><ul>${p.design.map(a=>`<li>${esc(a)}</li>`).join("")}</ul>`:""}${p.lifestyle?`<h4>Lifestyle</h4><ul><li>${esc(p.lifestyle)}</li></ul>`:""}</div>`).join("");
 /* notes */
 const notes=(D.notes||[]).slice();if(!notes.length)$("#know").hidden=true;else $("#notes").innerHTML=notes.map(n=>`<li>${n}</li>`).join("");
@@ -319,7 +323,7 @@ const wa=(AGENT.whatsapp||"").replace(/\D/g,"");
 const S=AGENT.socials||{},SN={instagram:"Instagram",facebook:"Facebook",tiktok:"TikTok",youtube:"YouTube",threads:"Threads",x:"X (Twitter)",linkedin:"LinkedIn",snapchat:"Snapchat"};
 $("#foot").innerHTML=`<div class="agent"><div class="sig"><img class="logo l-dark" src="brand/logo-dark.png" alt="${esc(AGENT.company)}" onerror="this.remove()"><img class="logo l-light" src="brand/logo-light.png" alt="${esc(AGENT.company)}" onerror="this.remove()"><img class="avatar" src="brand/agent.webp" alt="${esc(AGENT.name)}" onerror="this.remove()"><div><span class="by">Prepared by</span><b>${esc(AGENT.name)}</b>${AGENT.brn?` · BRN ${AGENT.brn}`:""}${AGENT.company?`<br><span style="color:var(--muted);font-size:13px">${esc(AGENT.company)}</span>`:""}</div></div>${wa?`<a class="wa" href="https://wa.me/${wa}?text=${encodeURIComponent("Hi "+(AGENT.name||"").split(" ")[0]+", I am interested in these projects: "+P.map(p=>p.name).join(", "))}" target="_blank" rel="noopener">${ico("whatsapp")} WhatsApp me</a>`:""}<div class="socials">${Object.keys(SN).filter(k=>S[k]&&ICO[k]).map(k=>`<a class="soc" href="${S[k]}" target="_blank" rel="noopener" aria-label="${SN[k]}">${ico(k)}</a>`).join("")}</div></div>
 <p>Facts, not advice. Prices, sizes and payment plans are from the developers' price lists and listings, and area averages from official transactions, as of ${esc(D.date)}; confirm them in the SPA before you buy.</p>
-<p class="credit">The Ultimate Real Estate Calculator · Apartment Comparison Report v1.0.0 © 2026 Abdulla Alzarooni · Real Estate with Abdulla Alzarooni${AGENT.formulas?" · "+esc(AGENT.formulas):""}</p>`;
+<p class="credit">The Ultimate Real Estate Calculator · Unit Comparison Report v1.1.0 © 2026 Abdulla Alzarooni · Real Estate with Abdulla Alzarooni${AGENT.formulas?" · "+esc(AGENT.formulas):""}</p>`;
 /* theme */
 {const btns=document.querySelectorAll(".theme-sw button"),set=t=>{if(t)document.documentElement.setAttribute("data-theme",t);else document.documentElement.removeAttribute("data-theme");btns.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.th===t)));try{t?localStorage.setItem("ac-theme",t):localStorage.removeItem("ac-theme")}catch(e){}};
  let t0=null;try{t0=localStorage.getItem("ac-theme")}catch(e){}if(t0)set(t0);

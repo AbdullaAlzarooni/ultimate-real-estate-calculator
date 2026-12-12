@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/AbdullaAlzarooni/ultimate-real-estate-calculator/releases/latest"><img src="https://img.shields.io/badge/latest-v1.9-2ea44f" alt="Latest: v1.9"></a>
+  <a href="https://github.com/AbdullaAlzarooni/ultimate-real-estate-calculator/releases/latest"><img src="https://img.shields.io/badge/latest-v1.10-2ea44f" alt="Latest: v1.10"></a>
   <img src="https://img.shields.io/badge/Claude-skills-d97757" alt="Claude skills">
   <img src="https://img.shields.io/badge/markets-Dubai%20%C2%B7%20Abu%20Dhabi-4f7099" alt="Dubai and Abu Dhabi">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-free%20to%20use%2C%20no%20resale-555" alt="License"></a>
@@ -57,15 +57,25 @@ A Bayut / Property Finder listing → price vs recent sales, rent and yield, cas
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="skills/apartment-comparison-report/README.md"><img src="docs/images/site/apartment-comparison.jpg" alt="Apartment Comparison Report"></a>
-<h3><a href="skills/apartment-comparison-report/README.md">Apartment Comparison Report</a> <sub>v1.0.0</sub></h3>
-2–4 apartment projects side by side → developer, handover, down payment and service charge, then unit type by unit type: down payment with fees, price per sqft vs the area and net yield at handover.
+<a href="skills/unit-comparison-report/README.md"><img src="docs/images/site/apartment-comparison.jpg" alt="Unit Comparison Report"></a>
+<h3><a href="skills/unit-comparison-report/README.md">Unit Comparison Report</a> <sub>v1.1.0</sub></h3>
+2–4 projects side by side, any unit type (studio to 6 bedroom, shops, offices) → developer, handover, down payment, residential and commercial service charge, then unit type by unit type: down payment with fees, price per sqft vs the area and net yield at handover.
 </td>
 <td width="50%" valign="top">
 <a href="skills/airbnb-report/README.md"><img src="docs/images/site/airbnb.jpg" alt="Airbnb Report"></a>
 <h3><a href="skills/airbnb-report/README.md">Airbnb Report</a> <sub>v1.0.0</sub></h3>
 Dubai or Abu Dhabi apartment as a holiday home → 52 weeks of real Airbnb rates, measured occupancy, every real cost, 4 cases from today's market to a fact-based upside, Airbnb vs long term.
 </td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="skills/commercial-area-comparison-report/README.md">Commercial Area Comparison Report</a> <sub>v1.0.0</sub></h3>
+Which Dubai community for a shop or an office → median price and rent per sqft, gross yield, yearly change, homes per shop / office (R/S, R/O, R/C) today and after the new supply, supply timeline, all against a Dubai row. Refreshes itself every 6 months.
+</td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 
@@ -94,6 +104,11 @@ Every report is one page your client can open on a phone, plus a PDF. A few sect
 | Attach a sales offer or brochure, paste a Bayut / Property Finder link, or just name the projects. | It reads the official sales and rents (DLD via DXB Interact, Bayut, ADREC for Abu Dhabi), the developer's documents and the maps, and never invents a number. | A finished report page and a client PDF with your name, logo and WhatsApp. Every number links to its source and every calculation is shown. |
 
 **Built in everywhere:** distressed deal test for owner resales · similar listings with possible distressed deals · mortgage (with developer × bank deals) · supply &amp; demand · view map and interactive area map · English and Arabic labels · light and dark themes.
+
+## What's new in v1.10
+- **New calculator: Commercial Area Comparison Report.** Dubai communities compared for shops and offices: prices, rents, yields, yearly change and homes per shop / office today and after the new supply, with a Dubai benchmark. Refreshes itself every 6 months.
+- **Unit Comparison Report** (was Apartment Comparison Report): any unit type, homes of any size plus **shops and offices**, with separate residential and commercial service charges.
+- **Shops and offices in the Ready, Off-plan and Post-Handover reports:** the area's commercial row and the R/S, R/O, R/C supply cards against Dubai.
 
 ## What's new in v1.9
 - **New calculator: Airbnb Report** (Dubai and Abu Dhabi). 52 weeks of real Airbnb nightly rates, occupancy from Airbnb's host page, every real cost (15.5% Airbnb fee, management, maintenance, tourism fee, service charge, furniture), 4 cases (Market, Well-managed, High occupancy, Upside), real peak-week and normal-week listings, Airbnb vs long-term rent, mortgage and equity release.
@@ -165,7 +180,9 @@ Ask for a report and attach what you have, for example:
 
 > Compare these villas: Bayn, Palm Springs and Avelia 4-beds *(or give the prices, areas and payment plans)*
 
-> Compare these apartment launches: Downtown Residences, Binghatti Aquarise and Canal Heights *(or attach the price lists)*
+> Compare these launches: Downtown Residences, Binghatti Aquarise and Canal Heights — studios to 3-beds and the shops *(or attach the price lists)*
+
+> Which area is best for an office under 1,000 sqft: Business Bay, JLT or Arjan?
 
 > Check this Emirates Auction villa *(paste the lot link and attach the site plan if you have it)*
 

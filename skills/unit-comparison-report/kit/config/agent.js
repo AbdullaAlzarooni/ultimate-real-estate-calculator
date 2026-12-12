@@ -5,6 +5,6 @@ const AGENT={
   company:"",         // e.g. "Your Brokerage"
   brn:"",             // Dubai broker registration number (BRN)
   whatsapp:"",        // e.g. "+971 50 123 4567"
-  formulas:"",        // optional credit line, e.g. "Formulas: My Apartment Comparison Form"
+  formulas:"",        // optional credit line, e.g. "Formulas: My Unit Comparison Form"
   socials:{instagram:"",facebook:"",tiktok:"",youtube:"",threads:"",x:"",linkedin:"",snapchat:""}  // full URLs
 };

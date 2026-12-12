@@ -2,6 +2,21 @@
 
 The collection has its own version; each calculator also has its own version and changelog.
 
+## v1.10 — 12 Dec 2026
+| Calculator | Version |
+|---|---|
+| Off-plan Report | 1.7.0 ([changelog](skills/offplan-report/CHANGELOG.md)) |
+| Post-Handover Report | 1.5.0 ([changelog](skills/posthandover-report/CHANGELOG.md)) |
+| Ready Property Report | 1.5.0 ([changelog](skills/ready-report/CHANGELOG.md)) |
+| Villa Comparison Report | 1.0.0 ([changelog](skills/villa-comparison-report/CHANGELOG.md)) |
+| **Unit Comparison Report** (was Apartment Comparison Report) | **1.1.0** ([changelog](skills/unit-comparison-report/CHANGELOG.md)) |
+| Airbnb Report | 1.0.0 ([changelog](skills/airbnb-report/CHANGELOG.md)) |
+| **Commercial Area Comparison Report** | **1.0.0 (new)** ([changelog](skills/commercial-area-comparison-report/CHANGELOG.md)) |
+
+- **New calculator: Commercial Area Comparison Report**: Dubai communities for shops and offices (prices, rents, yields, yearly change, homes per shop / office today and after the new supply, timeline, Dubai benchmark); self-refresh every 6 months.
+- **Unit Comparison Report 1.1.0**: renamed from Apartment Comparison Report; homes of any size plus shops and offices; residential and shops & offices service charges.
+- **Ready 1.5.0 · Off-plan 1.7.0 · Post-Handover 1.5.0**: shop / office units get the area's commercial row and R/S, R/O, R/C supply cards.
+
 ## v1.9 — 6 Dec 2026
 | Calculator | Version |
 |---|---|
@@ -9,7 +24,7 @@ The collection has its own version; each calculator also has its own version and
 | Post-Handover Report | 1.4.0 ([changelog](skills/posthandover-report/CHANGELOG.md)) |
 | Ready Property Report | 1.4.0 ([changelog](skills/ready-report/CHANGELOG.md)) |
 | Villa Comparison Report | 1.0.0 ([changelog](skills/villa-comparison-report/CHANGELOG.md)) |
-| Apartment Comparison Report | 1.0.0 ([changelog](skills/apartment-comparison-report/CHANGELOG.md)) |
+| Apartment Comparison Report | 1.0.0 ([changelog](skills/unit-comparison-report/CHANGELOG.md)) |
 | **Airbnb Report** | **1.0.0 (new)** ([changelog](skills/airbnb-report/CHANGELOG.md)) |
 
 - **New calculator: Airbnb Report** for Dubai and Abu Dhabi apartments (ready, off-plan, post-handover; cash or mortgage): 52 weeks of real Airbnb rates (top 75% of each week), occupancy from Airbnb's host page, every real cost incl. the 15.5% Airbnb fee and the tourism fee (Abu Dhabi 6% · Dubai Tourism Dirham), 4 cases, peak-week and normal-week listings, Airbnb vs long term, equity release. Example: an off-plan 2-bed + maid on Yas Island.

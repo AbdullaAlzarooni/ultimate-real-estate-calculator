@@ -1,5 +1,8 @@
 # Changelog — Ready Property Report
 
+## 1.5.0 — 12 Dec 2026
+- **Shops and offices:** new `references/commercial-supply.md`. For a shop or office the report adds the area's full commercial row from the Commercial Area Comparison Report skill (shop or office price and rent per sqft, gross yield, yearly change, size band, supply timeline, cautions) and the supply cards **R/S** (homes per shop), **R/O** (homes per office) and **R/C**, today and after the new supply, against Dubai. Only that area is researched; the data refreshes every 6 months after asking first.
+
 ## 1.4.0 — 3 Dec 2026
 - Worked auction example `kit/data/example-auction-villa.js` (court-auction villa, identifying details removed), linked from `references/villas-and-auctions.md`.
 - The Abu Dhabi guide (`references/abu-dhabi.md`) is now part of the skill.

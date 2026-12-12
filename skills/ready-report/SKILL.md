@@ -22,6 +22,7 @@ Read these before starting (all in `references/`):
 - `design.md`    – section order and design/wording decisions
 - `listings-and-evidence.md` – how to collect the project's sales, similar listings and resale info
 - `modules.md`   – optional modules (distressed deal, mortgage, market evidence, developer) and the section order
+- `commercial-supply.md` – shop/office units: R/S, R/O, R/C supply (dated snapshot + exact method)
 - `data-schema.md` – every field of the data file
 - `developer-section.md` – the optional Developer section
 - `abu-dhabi.md` – Abu Dhabi properties: DARI fees, adinteract + adxinteract (always both), rents, service charge, supply

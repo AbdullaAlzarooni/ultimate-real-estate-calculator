@@ -96,6 +96,9 @@ low-rise (G+2 or lower, mosque) · **amber** = 6+ floors lower than this buildin
   population ÷ people per home). Show it as a **range** (2–3 people per home), not a verdict.
 - Write: one takeaway sentence, a "matches what's selling" line, 4 short key points.
 
+- **Shop or office unit:** also follow `references/commercial-supply.md` (R/S homes per shop, R/O homes per office, R/C; newest dated snapshot; the skill re-does the whole snapshot itself every 6 months and saves it as a new version in the working folder).
+  **Plus the area's full row (all columns)** from the `commercial-area-comparison-report` skill (`~/.claude/skills/commercial-area-comparison-report/`), for **that community only**: area type; shop (or office) size band, median price per sqft and its yearly change, median rent per sqft and its yearly change, gross yield; homes vs commercial built and coming; supply timeline; every caution. Show each against the Dubai row, with sources and dates (Bayut DLD transactions, DXB Interact). Use the newest `areas-YYYY-MM.json` if it is under 6 months old and has the area; otherwise research only this area with that skill's method (`references/prices-rents.md`, `timeline-benchmark.md`). Never build the full page for a report, and add no link to it.
+
 ## 8. Photos
 **Always check both** Reelly (≈2000px) and GenieMap (up to 1440px) when the user has them.
 Compare every photo across both (contact sheet): same render → keep the larger file; different render

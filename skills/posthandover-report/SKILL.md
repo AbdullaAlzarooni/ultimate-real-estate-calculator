@@ -20,6 +20,7 @@ Read these before starting (all in `references/`):
 - `design.md`    – section order and design/wording decisions; post-handover additions at the end
 - `listings-and-evidence.md` – how to collect the project's sales, similar listings and resale info
 - `modules.md`   – optional modules (distressed deal, mortgage, market evidence, developer) and the section order
+- `commercial-supply.md` – shop/office units: R/S, R/O, R/C supply (dated snapshot + exact method)
 - `data-schema.md` – every field of the data file, including the post-handover fields
 
 The build kit is in `kit/` (copy it to a working folder first – see step 0).

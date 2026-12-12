@@ -1,10 +1,10 @@
-# Apartment Comparison Report
+# Unit Comparison Report
 
-[![Latest: 1.0.0](https://img.shields.io/badge/latest-1.0.0-2ea44f)](CHANGELOG.md)
+[![Latest: 1.1.0](https://img.shields.io/badge/latest-1.1.0-2ea44f)](CHANGELOG.md)
 
 Part of **[The Ultimate Real Estate Calculator](../../README.md)**.
 
-Compare 2–4 apartment projects side by side and get a client-ready report and PDF: developer, handover, down
+Compare 2–4 projects side by side — homes of any size, shops and offices — and get a client-ready report and PDF: developer, handover, down
 payment, service charge and quality, then unit type by unit type the down payment with fees, price per sqft vs the
 area average and the net yield at handover, with the best value in each row marked.
 

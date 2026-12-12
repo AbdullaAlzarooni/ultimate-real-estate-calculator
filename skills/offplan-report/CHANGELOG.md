@@ -1,5 +1,8 @@
 # Changelog — Off-plan Report
 
+## 1.7.0 — 12 Dec 2026
+- **Shops and offices:** new `references/commercial-supply.md`. For a shop or office the report adds the area's full commercial row from the Commercial Area Comparison Report skill (shop or office price and rent per sqft, gross yield, yearly change, size band, supply timeline, cautions) and the supply cards **R/S** (homes per shop), **R/O** (homes per office) and **R/C**, today and after the new supply, against Dubai. Only that area is researched; the data refreshes every 6 months after asking first.
+
 ## 1.6.0 — 4 Nov 2026
 - **Distressed verdict, new rule** (`references/modules.md` → Distressed verdict): both objectives met = distressed (7% rental ROI + 10% below, as before); if only one passes: **15%+ below on price alone = distressed**, 12–15% = almost, and **9%+ rental ROI without the 10% discount = "High-yield deal, not distressed"**. New "Distressed deal?" card after the two objectives; the listings table tags "Yes · price" and "High yield".
 - Listings: "vs sold" shown with one decimal (14.7%) so it matches the tag; wider column.

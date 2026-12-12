@@ -1,4 +1,10 @@
-# Apartment Comparison Report · Changelog
+# Unit Comparison Report · Changelog
+
+## 1.1.0 · 12 Dec 2026
+- Renamed from Apartment Comparison Report to **Unit Comparison Report**.
+- Any unit type: homes of any size plus **shops** and **offices** (`kind`).
+- Two service-charge rates per project: residential (`sc`) and shops & offices (`scCom`); net yield uses the right one.
+- Shops / offices compared with the area's commercial deals; optional homes-per-shop / per-office line vs Dubai (`supply`).
 
 ## 1.0.0 · 3 Dec 2026
 - First version: 2–4 apartment projects side by side with the Apartment Comparison Form maths (down payment with

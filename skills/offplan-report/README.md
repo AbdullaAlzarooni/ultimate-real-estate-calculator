@@ -1,6 +1,6 @@
 # Off-plan Report
 
-[![Latest: v1.6.0](https://img.shields.io/badge/latest-v1.6.0-2ea44f)](CHANGELOG.md)
+[![Latest: v1.7.0](https://img.shields.io/badge/latest-v1.7.0-2ea44f)](CHANGELOG.md)
 
 Part of **[The Ultimate Real Estate Calculator](../../README.md)**.
 

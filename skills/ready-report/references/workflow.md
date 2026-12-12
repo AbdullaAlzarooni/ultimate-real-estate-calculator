@@ -60,6 +60,9 @@ DXB Interact (`sources.md`): supply Active + Finished (every page), handovers by
 the last 12 months (Beds donut + Commercial), the building's unit mix with size ranges. Write one takeaway,
 a "matches what's selling" line and 4 key points.
 
+- **Shop or office unit:** also follow `references/commercial-supply.md` (R/S homes per shop, R/O homes per office, R/C; newest dated snapshot; the skill re-does the whole snapshot itself every 6 months and saves it as a new version in the working folder).
+  **Plus the area's full row (all columns)** from the `commercial-area-comparison-report` skill (`~/.claude/skills/commercial-area-comparison-report/`), for **that community only**: area type; shop (or office) size band, median price per sqft and its yearly change, median rent per sqft and its yearly change, gross yield; homes vs commercial built and coming; supply timeline; every caution. Show each against the Dubai row, with sources and dates (Bayut DLD transactions, DXB Interact). Use the newest `areas-YYYY-MM.json` if it is under 6 months old and has the area; otherwise research only this area with that skill's method (`references/prices-rents.md`, `timeline-benchmark.md`). Never build the full page for a report, and add no link to it.
+
 ## 8b. Developer section (only if the user said yes)
 Follow `developer-section.md`. Photos in `data/<name>-img/dev/`.
 
